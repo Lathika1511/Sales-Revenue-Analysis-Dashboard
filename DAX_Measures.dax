@@ -1,0 +1,59 @@
+-- Rename the imported table to SalesData (or update the table name below).
+
+Total Sales =
+SUM ( SalesData[Sales] )
+
+Total Profit =
+SUM ( SalesData[Profit] )
+
+Total Orders =
+DISTINCTCOUNT ( SalesData[Order_ID] )
+
+Total Customers =
+DISTINCTCOUNT ( SalesData[Customer] )
+
+Total Quantity =
+SUM ( SalesData[Quantity] )
+
+Profit Margin % =
+DIVIDE ( [Total Profit], [Total Sales], 0 )
+
+Average Order Value =
+DIVIDE ( [Total Sales], [Total Orders], 0 )
+
+Sales Previous Month =
+CALCULATE (
+    [Total Sales],
+    DATEADD ( SalesData[Order_Date], -1, MONTH )
+)
+
+Sales Growth % =
+DIVIDE (
+    [Total Sales] - [Sales Previous Month],
+    [Sales Previous Month],
+    0
+)
+
+Customer Rank =
+RANKX (
+    ALL ( SalesData[Customer] ),
+    [Total Sales],
+    ,
+    DESC,
+    DENSE
+)
+
+Product Rank =
+RANKX (
+    ALL ( SalesData[Product] ),
+    [Total Sales],
+    ,
+    DESC,
+    DENSE
+)
+
+Top 5 Customer Sales =
+IF ( [Customer Rank] <= 5, [Total Sales], BLANK() )
+
+Top 5 Product Sales =
+IF ( [Product Rank] <= 5, [Total Sales], BLANK() )

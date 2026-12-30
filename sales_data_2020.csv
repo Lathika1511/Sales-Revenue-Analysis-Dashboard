@@ -1,0 +1,1201 @@
+Order_ID,Order_Date,Region,Segment,Category,Product,Customer,Quantity,Unit_Price,Discount,Sales,Profit
+ORD-00001,2020-11-23,North,Home Office,Furniture,Desk,Customer 015,3,282.13,0.2,677.11,113.62
+ORD-00002,2020-10-06,North,Corporate,Technology,Laptop,Customer 006,4,587.44,0.15,1997.3,778.03
+ORD-00003,2020-04-11,West,Home Office,Office Supplies,Storage Box,Customer 015,8,25.8,0.0,206.4,39.7
+ORD-00004,2020-03-22,West,Corporate,Furniture,Desk,Customer 014,6,222.77,0.1,1202.96,452.3
+ORD-00005,2020-06-25,West,Consumer,Office Supplies,Storage Box,Customer 035,2,29.26,0.1,52.67,20.09
+ORD-00006,2020-05-30,Central,Home Office,Furniture,Cabinet,Customer 013,2,146.39,0.02,286.92,53.1
+ORD-00007,2020-02-10,Central,Consumer,Furniture,Bookcase,Customer 030,6,123.0,0.05,701.1,245.14
+ORD-00008,2020-05-16,West,Home Office,Office Supplies,Paper,Customer 039,3,18.22,0.02,53.57,19.71
+ORD-00009,2020-07-13,South,Home Office,Office Supplies,Stapler,Customer 015,6,10.11,0.0,60.66,21.31
+ORD-00010,2020-01-17,West,Corporate,Furniture,Chair,Customer 014,6,107.59,0.1,580.99,166.34
+ORD-00011,2020-11-25,East,Corporate,Technology,Monitor,Customer 048,5,196.01,0.1,882.04,119.65
+ORD-00012,2020-07-23,South,Consumer,Office Supplies,Storage Box,Customer 006,1,28.25,0.02,27.68,6.33
+ORD-00013,2020-12-14,East,Consumer,Furniture,Table,Customer 039,8,212.2,0.15,1442.96,200.96
+ORD-00014,2020-01-06,West,Consumer,Office Supplies,Stapler,Customer 049,5,9.87,0.05,46.88,17.77
+ORD-00015,2020-08-10,North,Consumer,Office Supplies,Pen,Customer 033,3,4.01,0.0,12.03,1.91
+ORD-00016,2020-06-01,Central,Home Office,Office Supplies,Binder,Customer 010,6,13.13,0.15,66.96,7.46
+ORD-00017,2020-09-28,Central,Home Office,Furniture,Table,Customer 002,2,242.44,0.05,460.64,156.92
+ORD-00018,2020-05-03,Central,Consumer,Technology,Printer,Customer 053,2,257.86,0.15,438.36,73.53
+ORD-00019,2020-03-06,West,Home Office,Technology,Keyboard,Customer 034,7,40.85,0.15,243.06,41.54
+ORD-00020,2020-12-19,North,Corporate,Furniture,Bookcase,Customer 029,8,120.9,0.02,947.86,377.05
+ORD-00021,2020-01-11,East,Consumer,Office Supplies,Binder,Customer 001,2,12.9,0.0,25.8,9.06
+ORD-00022,2020-01-17,Central,Consumer,Office Supplies,Binder,Customer 018,8,10.77,0.02,84.44,16.89
+ORD-00023,2020-10-19,East,Consumer,Furniture,Table,Customer 013,2,179.53,0.1,323.15,96.53
+ORD-00024,2020-07-29,East,Home Office,Technology,Laptop,Customer 004,7,703.4,0.0,4923.8,1700.7
+ORD-00025,2020-04-07,East,Consumer,Furniture,Desk,Customer 018,8,236.58,0.0,1892.64,543.3
+ORD-00026,2020-10-08,North,Home Office,Office Supplies,Paper,Customer 006,4,15.84,0.1,57.02,14.86
+ORD-00027,2020-07-24,Central,Consumer,Furniture,Chair,Customer 025,5,138.43,0.1,622.94,198.98
+ORD-00028,2020-12-22,Central,Home Office,Office Supplies,Storage Box,Customer 010,4,23.17,0.0,92.68,22.82
+ORD-00029,2020-10-04,North,Corporate,Technology,Laptop,Customer 038,8,650.67,0.15,4424.56,1549.79
+ORD-00030,2020-09-17,North,Consumer,Technology,Phone,Customer 005,4,463.37,0.15,1575.46,509.87
+ORD-00031,2020-10-31,North,Consumer,Furniture,Cabinet,Customer 037,6,202.39,0.02,1190.05,257.15
+ORD-00032,2020-06-09,South,Corporate,Technology,Keyboard,Customer 030,6,40.41,0.0,242.46,101.16
+ORD-00033,2020-11-14,Central,Consumer,Technology,Phone,Customer 014,5,416.49,0.05,1978.33,293.27
+ORD-00034,2020-05-05,South,Consumer,Furniture,Cabinet,Customer 046,5,182.04,0.2,728.16,168.44
+ORD-00035,2020-12-07,West,Corporate,Office Supplies,Paper,Customer 057,3,16.47,0.0,49.41,9.75
+ORD-00036,2020-03-20,South,Home Office,Technology,Keyboard,Customer 014,5,35.07,0.05,166.58,23.47
+ORD-00037,2020-01-27,North,Corporate,Furniture,Chair,Customer 001,6,131.71,0.2,632.21,60.73
+ORD-00038,2020-03-23,West,Home Office,Office Supplies,Storage Box,Customer 036,1,21.51,0.2,17.21,2.04
+ORD-00039,2020-10-06,North,Corporate,Office Supplies,Stapler,Customer 010,7,7.79,0.05,51.8,15.7
+ORD-00040,2020-01-21,Central,Consumer,Office Supplies,Binder,Customer 043,2,11.37,0.15,19.33,2.56
+ORD-00041,2020-07-27,Central,Home Office,Technology,Monitor,Customer 056,3,210.86,0.02,619.93,94.59
+ORD-00042,2020-01-13,North,Corporate,Furniture,Desk,Customer 018,3,286.9,0.0,860.7,262.72
+ORD-00043,2020-01-20,Central,Consumer,Technology,Printer,Customer 023,5,245.39,0.02,1202.41,420.99
+ORD-00044,2020-12-03,North,Corporate,Furniture,Chair,Customer 050,5,113.57,0.15,482.67,133.99
+ORD-00045,2020-10-01,South,Consumer,Technology,Keyboard,Customer 012,5,29.18,0.15,124.02,33.13
+ORD-00046,2020-06-09,East,Home Office,Technology,Printer,Customer 058,4,200.57,0.2,641.82,166.35
+ORD-00047,2020-09-23,Central,Home Office,Office Supplies,Binder,Customer 024,7,10.14,0.2,56.78,6.46
+ORD-00048,2020-11-15,South,Consumer,Office Supplies,Pen,Customer 033,5,4.24,0.05,20.14,5.88
+ORD-00049,2020-05-31,East,Consumer,Furniture,Table,Customer 044,3,218.73,0.05,623.38,181.2
+ORD-00050,2020-01-01,South,Consumer,Furniture,Cabinet,Customer 039,6,172.79,0.1,933.07,188.77
+ORD-00051,2020-09-18,East,Home Office,Technology,Laptop,Customer 019,6,554.85,0.02,3262.52,701.97
+ORD-00052,2020-04-25,West,Consumer,Technology,Laptop,Customer 016,8,676.04,0.0,5408.32,1532.58
+ORD-00053,2020-11-18,East,Home Office,Office Supplies,Storage Box,Customer 032,7,22.7,0.2,127.12,23.35
+ORD-00054,2020-02-24,West,Consumer,Technology,Phone,Customer 030,1,489.92,0.0,489.92,138.68
+ORD-00055,2020-08-25,West,Home Office,Office Supplies,Pen,Customer 049,8,4.16,0.2,26.62,3.26
+ORD-00056,2020-08-06,Central,Home Office,Furniture,Desk,Customer 048,8,255.33,0.02,2001.79,330.38
+ORD-00057,2020-05-21,West,Home Office,Furniture,Desk,Customer 018,8,220.45,0.05,1675.42,573.25
+ORD-00058,2020-06-20,South,Home Office,Technology,Monitor,Customer 010,4,172.42,0.02,675.89,138.61
+ORD-00059,2020-02-02,South,Corporate,Office Supplies,Storage Box,Customer 027,1,22.36,0.1,20.12,5.8
+ORD-00060,2020-10-26,Central,Consumer,Office Supplies,Storage Box,Customer 031,1,28.98,0.05,27.53,5.13
+ORD-00061,2020-08-02,East,Home Office,Office Supplies,Stapler,Customer 058,4,8.96,0.05,34.05,9.59
+ORD-00062,2020-01-15,South,Home Office,Office Supplies,Storage Box,Customer 047,3,28.06,0.02,82.5,10.13
+ORD-00063,2020-09-30,North,Corporate,Office Supplies,Stapler,Customer 043,1,7.65,0.1,6.89,2.51
+ORD-00064,2020-08-24,North,Corporate,Furniture,Bookcase,Customer 014,8,131.27,0.1,945.14,303.88
+ORD-00065,2020-08-03,South,Consumer,Furniture,Chair,Customer 048,1,141.6,0.05,134.52,46.44
+ORD-00066,2020-02-05,West,Home Office,Technology,Laptop,Customer 016,4,729.38,0.15,2479.89,872.39
+ORD-00067,2020-03-05,East,Consumer,Office Supplies,Binder,Customer 030,5,13.15,0.02,64.44,15.16
+ORD-00068,2020-02-28,West,Consumer,Furniture,Chair,Customer 038,1,138.53,0.15,117.75,22.88
+ORD-00069,2020-07-11,South,Home Office,Technology,Laptop,Customer 038,4,556.84,0.05,2115.99,333.08
+ORD-00070,2020-11-03,West,Home Office,Technology,Keyboard,Customer 035,7,37.04,0.0,259.28,69.54
+ORD-00071,2020-06-23,North,Corporate,Furniture,Chair,Customer 028,6,125.86,0.1,679.64,131.04
+ORD-00072,2020-08-10,North,Home Office,Office Supplies,Pen,Customer 040,8,3.95,0.2,25.28,5.37
+ORD-00073,2020-06-14,Central,Consumer,Furniture,Table,Customer 016,8,215.28,0.2,1377.79,380.69
+ORD-00074,2020-01-15,East,Corporate,Technology,Printer,Customer 014,6,243.59,0.05,1388.46,456.25
+ORD-00075,2020-11-01,West,Corporate,Office Supplies,Paper,Customer 034,4,15.31,0.2,48.99,13.13
+ORD-00076,2020-10-11,West,Home Office,Furniture,Table,Customer 029,1,179.23,0.02,175.65,51.94
+ORD-00077,2020-05-04,South,Home Office,Furniture,Table,Customer 036,6,204.37,0.2,980.98,220.61
+ORD-00078,2020-06-29,West,Corporate,Furniture,Bookcase,Customer 015,2,151.15,0.05,287.19,108.17
+ORD-00079,2020-10-01,Central,Home Office,Technology,Monitor,Customer 014,8,165.52,0.15,1125.54,117.64
+ORD-00080,2020-09-25,East,Consumer,Technology,Keyboard,Customer 015,6,30.96,0.0,185.76,38.56
+ORD-00081,2020-03-05,South,Consumer,Office Supplies,Pen,Customer 045,3,4.2,0.1,11.34,4.24
+ORD-00082,2020-01-07,East,Corporate,Furniture,Table,Customer 022,3,245.19,0.05,698.79,90.97
+ORD-00083,2020-09-01,North,Consumer,Furniture,Table,Customer 005,1,183.67,0.15,156.12,17.6
+ORD-00084,2020-02-13,Central,Consumer,Office Supplies,Storage Box,Customer 039,4,27.48,0.1,98.93,26.7
+ORD-00085,2020-08-14,South,Home Office,Furniture,Bookcase,Customer 037,1,145.53,0.2,116.42,41.94
+ORD-00086,2020-04-16,West,Corporate,Office Supplies,Paper,Customer 011,4,15.89,0.0,63.56,23.71
+ORD-00087,2020-07-28,East,Home Office,Furniture,Bookcase,Customer 003,4,129.32,0.05,491.42,99.07
+ORD-00088,2020-08-20,North,Consumer,Furniture,Cabinet,Customer 043,4,170.28,0.15,578.95,191.09
+ORD-00089,2020-03-17,Central,Consumer,Technology,Laptop,Customer 011,5,672.24,0.15,2857.02,346.11
+ORD-00090,2020-08-12,North,Home Office,Furniture,Table,Customer 018,8,205.29,0.15,1395.97,538.2
+ORD-00091,2020-08-09,West,Home Office,Furniture,Chair,Customer 006,4,139.95,0.15,475.83,105.33
+ORD-00092,2020-01-11,Central,Home Office,Furniture,Cabinet,Customer 003,3,173.14,0.2,415.54,106.93
+ORD-00093,2020-05-22,North,Home Office,Furniture,Table,Customer 006,8,198.51,0.05,1508.68,477.02
+ORD-00094,2020-02-23,Central,Corporate,Furniture,Table,Customer 019,7,233.71,0.15,1390.57,537.44
+ORD-00095,2020-02-15,South,Corporate,Technology,Printer,Customer 056,1,232.49,0.15,197.62,51.17
+ORD-00096,2020-01-28,North,Corporate,Office Supplies,Storage Box,Customer 041,8,27.34,0.02,214.35,72.21
+ORD-00097,2020-03-08,Central,Corporate,Office Supplies,Storage Box,Customer 008,1,29.26,0.15,24.87,3.92
+ORD-00098,2020-12-29,North,Home Office,Technology,Phone,Customer 027,2,432.43,0.0,864.86,243.51
+ORD-00099,2020-03-01,West,Consumer,Furniture,Bookcase,Customer 033,5,135.74,0.1,610.83,67.76
+ORD-00100,2020-05-04,East,Consumer,Furniture,Desk,Customer 059,3,294.07,0.05,838.1,151.44
+ORD-00101,2020-07-31,South,Home Office,Furniture,Chair,Customer 019,5,134.58,0.15,571.97,55.96
+ORD-00102,2020-09-07,Central,Corporate,Office Supplies,Storage Box,Customer 023,6,25.47,0.15,129.9,36.94
+ORD-00103,2020-06-13,Central,Home Office,Technology,Phone,Customer 025,4,541.52,0.1,1949.47,764.01
+ORD-00104,2020-08-30,West,Corporate,Furniture,Desk,Customer 032,1,225.02,0.15,191.27,56.98
+ORD-00105,2020-02-21,Central,Corporate,Technology,Phone,Customer 059,8,396.25,0.02,3106.6,913.36
+ORD-00106,2020-12-01,Central,Consumer,Furniture,Bookcase,Customer 022,7,147.55,0.05,981.21,153.85
+ORD-00107,2020-09-30,South,Corporate,Office Supplies,Storage Box,Customer 056,1,26.06,0.02,25.54,5.81
+ORD-00108,2020-05-27,Central,Home Office,Technology,Printer,Customer 007,2,215.54,0.2,344.86,103.51
+ORD-00109,2020-01-15,North,Consumer,Furniture,Bookcase,Customer 024,7,122.14,0.15,726.73,199.04
+ORD-00110,2020-12-15,West,Consumer,Technology,Laptop,Customer 040,7,678.01,0.02,4651.15,1245.11
+ORD-00111,2020-10-25,North,Corporate,Office Supplies,Pen,Customer 030,5,4.24,0.1,19.08,2.57
+ORD-00112,2020-12-12,East,Consumer,Furniture,Bookcase,Customer 038,5,147.0,0.1,661.5,130.91
+ORD-00113,2020-08-21,Central,Consumer,Furniture,Table,Customer 007,4,201.03,0.05,763.91,183.38
+ORD-00114,2020-12-24,South,Home Office,Furniture,Bookcase,Customer 001,1,160.7,0.2,128.56,30.98
+ORD-00115,2020-05-26,West,Consumer,Office Supplies,Pen,Customer 015,4,4.17,0.2,13.34,2.18
+ORD-00116,2020-12-03,West,Consumer,Office Supplies,Paper,Customer 058,1,16.76,0.1,15.08,5.96
+ORD-00117,2020-07-05,West,Consumer,Furniture,Bookcase,Customer 048,7,123.65,0.02,848.24,153.57
+ORD-00118,2020-07-06,East,Corporate,Technology,Keyboard,Customer 059,8,40.89,0.05,310.76,58.59
+ORD-00119,2020-06-22,West,Corporate,Technology,Monitor,Customer 049,4,203.34,0.2,650.69,122.12
+ORD-00120,2020-07-22,Central,Home Office,Furniture,Chair,Customer 051,7,99.0,0.15,589.05,212.31
+ORD-00121,2020-07-07,West,Home Office,Furniture,Cabinet,Customer 025,6,150.33,0.02,883.94,243.58
+ORD-00122,2020-11-13,Central,Home Office,Furniture,Cabinet,Customer 015,2,183.53,0.1,330.35,43.67
+ORD-00123,2020-06-03,West,Consumer,Technology,Laptop,Customer 003,5,766.05,0.0,3830.25,1497.02
+ORD-00124,2020-10-02,North,Corporate,Furniture,Cabinet,Customer 027,3,199.28,0.2,478.27,172.32
+ORD-00125,2020-09-07,West,Corporate,Technology,Keyboard,Customer 014,8,34.3,0.02,268.91,43.12
+ORD-00126,2020-02-20,Central,Corporate,Office Supplies,Pen,Customer 004,7,3.68,0.0,25.76,3.49
+ORD-00127,2020-08-20,North,Consumer,Office Supplies,Stapler,Customer 002,1,9.93,0.02,9.73,1.17
+ORD-00128,2020-10-16,North,Home Office,Technology,Phone,Customer 014,4,450.38,0.02,1765.49,318.51
+ORD-00129,2020-11-01,North,Consumer,Technology,Phone,Customer 017,3,412.6,0.0,1237.8,470.93
+ORD-00130,2020-07-02,West,Consumer,Office Supplies,Pen,Customer 002,3,3.66,0.02,10.76,2.09
+ORD-00131,2020-09-26,North,Consumer,Furniture,Table,Customer 050,6,211.0,0.0,1266.0,360.05
+ORD-00132,2020-04-23,Central,Consumer,Office Supplies,Stapler,Customer 020,8,9.46,0.0,75.68,30.4
+ORD-00133,2020-09-02,Central,Corporate,Office Supplies,Paper,Customer 032,8,15.24,0.0,121.92,39.42
+ORD-00134,2020-03-16,North,Corporate,Office Supplies,Stapler,Customer 036,6,8.61,0.15,43.91,10.47
+ORD-00135,2020-08-20,East,Corporate,Technology,Laptop,Customer 055,4,633.64,0.02,2483.87,727.42
+ORD-00136,2020-08-20,South,Home Office,Technology,Keyboard,Customer 028,6,37.08,0.05,211.36,26.72
+ORD-00137,2020-12-17,Central,Consumer,Technology,Laptop,Customer 006,7,555.6,0.2,3111.36,865.6
+ORD-00138,2020-03-07,East,Home Office,Office Supplies,Stapler,Customer 022,2,8.71,0.2,13.94,1.5
+ORD-00139,2020-08-04,Central,Home Office,Technology,Keyboard,Customer 039,5,33.13,0.15,140.8,34.53
+ORD-00140,2020-03-20,West,Consumer,Technology,Keyboard,Customer 055,6,30.15,0.05,171.85,41.29
+ORD-00141,2020-08-07,Central,Home Office,Office Supplies,Stapler,Customer 002,5,7.47,0.05,35.48,7.16
+ORD-00142,2020-06-07,Central,Corporate,Technology,Monitor,Customer 056,3,184.3,0.1,497.61,191.14
+ORD-00143,2020-11-20,Central,Consumer,Office Supplies,Stapler,Customer 014,7,8.74,0.05,58.12,21.23
+ORD-00144,2020-06-08,West,Home Office,Office Supplies,Paper,Customer 057,1,15.77,0.15,13.4,5.13
+ORD-00145,2020-02-11,South,Home Office,Furniture,Table,Customer 039,8,203.51,0.02,1595.52,303.97
+ORD-00146,2020-02-28,South,Consumer,Furniture,Cabinet,Customer 032,5,146.36,0.1,658.62,72.23
+ORD-00147,2020-01-29,North,Corporate,Technology,Monitor,Customer 049,5,166.36,0.0,831.8,347.43
+ORD-00148,2020-08-08,North,Corporate,Office Supplies,Binder,Customer 033,6,10.15,0.2,48.72,18.38
+ORD-00149,2020-01-10,East,Consumer,Furniture,Cabinet,Customer 028,7,188.2,0.1,1185.66,377.21
+ORD-00150,2020-07-26,North,Corporate,Technology,Phone,Customer 030,6,408.83,0.0,2452.98,851.2
+ORD-00151,2020-10-28,South,Consumer,Furniture,Bookcase,Customer 048,6,125.97,0.02,740.7,291.9
+ORD-00152,2020-11-20,North,Home Office,Technology,Keyboard,Customer 023,3,31.68,0.02,93.14,31.69
+ORD-00153,2020-03-29,West,Home Office,Technology,Monitor,Customer 050,8,177.66,0.15,1208.09,204.82
+ORD-00154,2020-08-17,West,Home Office,Office Supplies,Stapler,Customer 021,6,7.87,0.0,47.22,13.19
+ORD-00155,2020-11-19,South,Corporate,Office Supplies,Paper,Customer 023,2,16.77,0.1,30.19,11.89
+ORD-00156,2020-07-07,Central,Consumer,Office Supplies,Paper,Customer 040,7,17.76,0.15,105.67,11.75
+ORD-00157,2020-01-22,East,Home Office,Office Supplies,Binder,Customer 021,8,12.01,0.0,96.08,27.37
+ORD-00158,2020-06-24,Central,Consumer,Office Supplies,Binder,Customer 003,4,12.9,0.1,46.44,11.51
+ORD-00159,2020-11-08,North,Corporate,Furniture,Table,Customer 027,6,223.52,0.0,1341.12,245.74
+ORD-00160,2020-11-27,South,Corporate,Technology,Phone,Customer 044,7,442.7,0.2,2479.12,333.52
+ORD-00161,2020-11-04,Central,Corporate,Technology,Phone,Customer 043,3,552.01,0.05,1573.23,192.23
+ORD-00162,2020-12-23,West,Consumer,Office Supplies,Paper,Customer 020,7,18.93,0.05,125.88,21.22
+ORD-00163,2020-12-09,West,Home Office,Office Supplies,Stapler,Customer 006,7,9.03,0.0,63.21,19.67
+ORD-00164,2020-04-02,Central,Corporate,Furniture,Desk,Customer 015,3,227.7,0.05,648.94,103.29
+ORD-00165,2020-02-21,East,Home Office,Office Supplies,Stapler,Customer 003,6,10.22,0.15,52.12,18.67
+ORD-00166,2020-07-11,North,Consumer,Office Supplies,Stapler,Customer 052,3,9.72,0.0,29.16,8.65
+ORD-00167,2020-12-12,West,Corporate,Office Supplies,Pen,Customer 049,8,3.62,0.02,28.38,9.2
+ORD-00168,2020-08-28,Central,Consumer,Furniture,Cabinet,Customer 029,8,191.97,0.1,1382.18,351.25
+ORD-00169,2020-08-02,Central,Consumer,Office Supplies,Binder,Customer 056,5,10.07,0.1,45.32,6.47
+ORD-00170,2020-10-10,Central,Home Office,Office Supplies,Paper,Customer 019,2,19.7,0.05,37.43,10.39
+ORD-00171,2020-09-19,North,Corporate,Technology,Monitor,Customer 053,8,204.92,0.0,1639.36,484.48
+ORD-00172,2020-07-21,East,Consumer,Furniture,Chair,Customer 024,4,99.62,0.0,398.48,67.04
+ORD-00173,2020-11-28,South,Consumer,Technology,Laptop,Customer 019,8,695.88,0.02,5455.7,1033.02
+ORD-00174,2020-08-28,East,Consumer,Technology,Laptop,Customer 017,4,728.38,0.15,2476.49,285.87
+ORD-00175,2020-11-07,East,Consumer,Furniture,Desk,Customer 020,2,217.67,0.1,391.81,83.58
+ORD-00176,2020-11-14,East,Consumer,Furniture,Cabinet,Customer 035,1,183.31,0.15,155.81,50.63
+ORD-00177,2020-03-14,South,Consumer,Office Supplies,Pen,Customer 016,7,3.55,0.2,19.88,7.24
+ORD-00178,2020-07-03,North,Home Office,Office Supplies,Stapler,Customer 051,1,8.65,0.1,7.79,3.05
+ORD-00179,2020-07-17,Central,Corporate,Office Supplies,Paper,Customer 023,2,16.99,0.2,27.18,5.24
+ORD-00180,2020-02-23,West,Home Office,Furniture,Desk,Customer 003,6,264.31,0.2,1268.69,428.15
+ORD-00181,2020-12-16,East,Home Office,Furniture,Desk,Customer 052,3,219.11,0.1,591.6,233.03
+ORD-00182,2020-04-13,North,Consumer,Technology,Keyboard,Customer 060,5,35.19,0.15,149.56,38.21
+ORD-00183,2020-01-19,West,Consumer,Furniture,Bookcase,Customer 056,1,158.44,0.05,150.52,49.75
+ORD-00184,2020-07-07,East,Corporate,Office Supplies,Storage Box,Customer 058,7,23.55,0.02,161.55,43.32
+ORD-00185,2020-09-11,South,Home Office,Furniture,Chair,Customer 047,7,101.81,0.15,605.77,59.95
+ORD-00186,2020-04-02,East,Corporate,Technology,Laptop,Customer 021,5,604.72,0.15,2570.06,468.27
+ORD-00187,2020-03-26,West,Corporate,Furniture,Chair,Customer 047,6,124.96,0.1,674.78,217.71
+ORD-00188,2020-01-30,North,Home Office,Furniture,Bookcase,Customer 033,3,162.82,0.02,478.69,77.74
+ORD-00189,2020-12-13,West,Consumer,Technology,Laptop,Customer 016,6,617.74,0.15,3150.47,1221.7
+ORD-00190,2020-03-19,West,Corporate,Furniture,Table,Customer 049,2,215.59,0.15,366.5,105.34
+ORD-00191,2020-06-09,West,Consumer,Technology,Laptop,Customer 048,3,649.78,0.1,1754.41,229.72
+ORD-00192,2020-03-01,South,Corporate,Office Supplies,Storage Box,Customer 014,5,26.75,0.1,120.38,41.52
+ORD-00193,2020-03-10,Central,Corporate,Technology,Printer,Customer 006,6,233.29,0.2,1119.79,414.9
+ORD-00194,2020-10-04,South,Corporate,Technology,Monitor,Customer 051,6,180.57,0.0,1083.42,134.84
+ORD-00195,2020-03-12,South,Corporate,Technology,Keyboard,Customer 036,6,34.59,0.15,176.41,63.26
+ORD-00196,2020-02-14,North,Corporate,Office Supplies,Storage Box,Customer 034,7,27.42,0.15,163.15,61.24
+ORD-00197,2020-06-11,West,Corporate,Furniture,Cabinet,Customer 023,3,198.81,0.15,506.97,104.21
+ORD-00198,2020-04-03,West,Consumer,Furniture,Cabinet,Customer 059,1,195.88,0.15,166.5,58.54
+ORD-00199,2020-03-25,North,Home Office,Technology,Keyboard,Customer 034,5,39.36,0.05,186.96,66.11
+ORD-00200,2020-10-09,South,Home Office,Furniture,Cabinet,Customer 035,2,175.16,0.02,343.31,82.21
+ORD-00201,2020-10-24,North,Home Office,Office Supplies,Stapler,Customer 022,1,10.05,0.0,10.05,3.98
+ORD-00202,2020-11-24,West,Corporate,Office Supplies,Binder,Customer 050,7,12.51,0.0,87.57,23.7
+ORD-00203,2020-11-17,East,Home Office,Furniture,Table,Customer 016,7,194.69,0.0,1362.83,290.85
+ORD-00204,2020-03-21,East,Corporate,Furniture,Desk,Customer 022,3,242.46,0.2,581.9,171.2
+ORD-00205,2020-06-25,Central,Consumer,Furniture,Cabinet,Customer 036,2,163.6,0.1,294.48,108.44
+ORD-00206,2020-08-18,South,Consumer,Technology,Keyboard,Customer 025,7,31.83,0.02,218.35,37.77
+ORD-00207,2020-10-22,West,Consumer,Technology,Printer,Customer 033,8,219.9,0.05,1671.24,440.02
+ORD-00208,2020-02-16,Central,Home Office,Furniture,Desk,Customer 014,6,217.75,0.05,1241.17,327.71
+ORD-00209,2020-11-30,West,Corporate,Office Supplies,Paper,Customer 055,2,17.55,0.05,33.34,6.48
+ORD-00210,2020-07-25,South,Corporate,Technology,Phone,Customer 036,4,456.24,0.05,1733.71,676.91
+ORD-00211,2020-09-15,East,Home Office,Furniture,Cabinet,Customer 044,2,151.61,0.0,303.22,91.52
+ORD-00212,2020-06-22,East,Corporate,Technology,Monitor,Customer 039,7,180.01,0.0,1260.07,514.52
+ORD-00213,2020-12-31,South,Corporate,Office Supplies,Storage Box,Customer 010,3,23.45,0.15,59.8,18.06
+ORD-00214,2020-07-20,Central,Home Office,Furniture,Cabinet,Customer 022,8,188.15,0.05,1429.94,386.13
+ORD-00215,2020-01-09,South,Home Office,Technology,Printer,Customer 038,5,243.5,0.2,974.0,125.03
+ORD-00216,2020-11-18,North,Corporate,Furniture,Cabinet,Customer 037,4,188.95,0.15,642.43,162.77
+ORD-00217,2020-09-25,West,Home Office,Furniture,Desk,Customer 053,4,216.16,0.2,691.71,246.96
+ORD-00218,2020-01-10,East,Corporate,Technology,Printer,Customer 045,4,212.9,0.15,723.86,87.84
+ORD-00219,2020-02-01,West,Home Office,Technology,Phone,Customer 021,8,484.4,0.05,3681.44,462.0
+ORD-00220,2020-08-23,Central,Corporate,Office Supplies,Pen,Customer 044,5,4.16,0.02,20.38,2.65
+ORD-00221,2020-05-22,East,Consumer,Furniture,Bookcase,Customer 046,4,149.59,0.1,538.52,166.88
+ORD-00222,2020-06-27,East,Home Office,Furniture,Bookcase,Customer 008,7,159.95,0.1,1007.68,160.71
+ORD-00223,2020-03-15,South,Corporate,Office Supplies,Paper,Customer 023,8,19.01,0.2,121.66,29.96
+ORD-00224,2020-04-13,Central,Corporate,Office Supplies,Pen,Customer 009,2,4.17,0.15,7.09,2.31
+ORD-00225,2020-01-26,West,Home Office,Technology,Monitor,Customer 004,2,174.38,0.2,279.01,69.27
+ORD-00226,2020-12-14,West,Consumer,Office Supplies,Binder,Customer 027,8,11.9,0.02,93.3,17.75
+ORD-00227,2020-05-27,South,Home Office,Technology,Laptop,Customer 042,4,658.23,0.2,2106.34,284.15
+ORD-00228,2020-01-20,Central,Consumer,Furniture,Desk,Customer 060,1,306.54,0.1,275.89,46.52
+ORD-00229,2020-04-05,Central,Corporate,Technology,Laptop,Customer 020,2,750.26,0.05,1425.49,466.32
+ORD-00230,2020-11-24,East,Corporate,Technology,Phone,Customer 030,5,426.92,0.0,2134.6,684.77
+ORD-00231,2020-08-22,West,Home Office,Technology,Laptop,Customer 048,6,718.04,0.15,3662.0,714.75
+ORD-00232,2020-04-08,North,Home Office,Furniture,Table,Customer 033,6,178.76,0.2,858.05,310.09
+ORD-00233,2020-03-12,East,Consumer,Technology,Keyboard,Customer 025,4,34.33,0.05,130.45,16.47
+ORD-00234,2020-06-03,East,Home Office,Technology,Keyboard,Customer 042,6,37.43,0.0,224.58,49.33
+ORD-00235,2020-08-26,South,Corporate,Office Supplies,Stapler,Customer 060,5,9.62,0.2,38.48,4.43
+ORD-00236,2020-05-31,South,Consumer,Technology,Monitor,Customer 031,3,177.08,0.15,451.55,128.88
+ORD-00237,2020-12-25,East,Corporate,Office Supplies,Binder,Customer 049,4,12.78,0.15,43.45,5.89
+ORD-00238,2020-02-11,East,Home Office,Office Supplies,Pen,Customer 005,2,3.37,0.15,5.73,0.73
+ORD-00239,2020-04-13,East,Consumer,Technology,Keyboard,Customer 055,8,30.16,0.02,236.45,47.75
+ORD-00240,2020-09-07,North,Home Office,Furniture,Chair,Customer 030,3,120.57,0.1,325.54,76.77
+ORD-00241,2020-10-13,East,Corporate,Office Supplies,Paper,Customer 026,5,20.05,0.2,80.2,26.04
+ORD-00242,2020-02-07,North,Corporate,Office Supplies,Paper,Customer 035,1,20.82,0.0,20.82,2.58
+ORD-00243,2020-08-29,North,Corporate,Technology,Monitor,Customer 050,7,171.87,0.1,1082.78,292.83
+ORD-00244,2020-07-12,South,Home Office,Office Supplies,Stapler,Customer 009,6,7.76,0.15,39.58,11.07
+ORD-00245,2020-03-06,West,Consumer,Technology,Laptop,Customer 020,8,690.6,0.15,4696.08,1269.17
+ORD-00246,2020-07-13,Central,Consumer,Furniture,Bookcase,Customer 010,5,124.3,0.2,497.2,79.73
+ORD-00247,2020-01-17,West,Corporate,Office Supplies,Paper,Customer 016,4,15.2,0.15,51.68,20.02
+ORD-00248,2020-11-02,West,Consumer,Technology,Laptop,Customer 026,8,587.84,0.02,4608.67,878.8
+ORD-00249,2020-01-29,North,Corporate,Technology,Phone,Customer 021,6,434.54,0.02,2555.1,309.91
+ORD-00250,2020-09-23,South,Corporate,Furniture,Chair,Customer 036,3,125.44,0.1,338.69,80.69
+ORD-00251,2020-01-25,Central,Home Office,Office Supplies,Storage Box,Customer 051,6,26.77,0.1,144.56,52.08
+ORD-00252,2020-07-11,North,Home Office,Furniture,Desk,Customer 055,4,241.35,0.2,772.32,267.76
+ORD-00253,2020-08-25,Central,Home Office,Furniture,Table,Customer 036,3,201.56,0.05,574.45,201.92
+ORD-00254,2020-11-27,North,Corporate,Furniture,Chair,Customer 035,4,100.63,0.1,362.27,73.5
+ORD-00255,2020-11-04,North,Consumer,Technology,Phone,Customer 047,4,476.44,0.05,1810.47,582.15
+ORD-00256,2020-01-08,North,Consumer,Office Supplies,Paper,Customer 048,8,20.69,0.2,132.42,27.63
+ORD-00257,2020-04-14,South,Consumer,Office Supplies,Pen,Customer 050,5,3.83,0.15,16.28,3.3
+ORD-00258,2020-06-06,South,Home Office,Furniture,Table,Customer 007,8,229.78,0.05,1746.33,241.34
+ORD-00259,2020-07-08,South,Consumer,Office Supplies,Binder,Customer 048,3,9.91,0.15,25.27,2.96
+ORD-00260,2020-10-23,West,Corporate,Technology,Monitor,Customer 022,4,172.21,0.02,675.06,180.38
+ORD-00261,2020-12-01,Central,Corporate,Furniture,Table,Customer 047,8,207.04,0.2,1325.06,200.76
+ORD-00262,2020-03-27,North,Home Office,Furniture,Desk,Customer 059,1,262.24,0.0,262.24,35.78
+ORD-00263,2020-12-08,North,Consumer,Furniture,Desk,Customer 054,4,219.56,0.02,860.68,356.54
+ORD-00264,2020-09-15,East,Consumer,Office Supplies,Stapler,Customer 059,8,9.52,0.0,76.16,31.84
+ORD-00265,2020-10-09,South,Consumer,Office Supplies,Pen,Customer 035,5,3.3,0.2,13.2,2.48
+ORD-00266,2020-04-01,North,Consumer,Office Supplies,Binder,Customer 016,4,12.52,0.05,47.58,7.99
+ORD-00267,2020-05-16,West,Consumer,Furniture,Table,Customer 030,4,247.06,0.02,968.48,316.7
+ORD-00268,2020-02-11,West,Home Office,Technology,Laptop,Customer 026,7,621.26,0.1,3913.94,1519.26
+ORD-00269,2020-01-05,West,Consumer,Furniture,Table,Customer 042,6,214.98,0.0,1289.88,195.5
+ORD-00270,2020-01-22,South,Home Office,Office Supplies,Storage Box,Customer 018,1,28.82,0.2,23.06,2.59
+ORD-00271,2020-10-05,East,Consumer,Technology,Keyboard,Customer 002,4,36.1,0.2,115.52,16.6
+ORD-00272,2020-02-09,South,Home Office,Technology,Phone,Customer 054,7,510.59,0.15,3038.01,905.27
+ORD-00273,2020-03-12,West,Home Office,Office Supplies,Paper,Customer 033,6,15.11,0.1,81.59,27.36
+ORD-00274,2020-02-08,South,Home Office,Office Supplies,Storage Box,Customer 050,6,20.77,0.05,118.39,21.01
+ORD-00275,2020-08-18,East,Corporate,Office Supplies,Storage Box,Customer 028,3,26.62,0.2,63.89,17.63
+ORD-00276,2020-11-12,South,Consumer,Office Supplies,Paper,Customer 006,5,15.76,0.2,63.04,9.76
+ORD-00277,2020-03-19,West,Corporate,Furniture,Chair,Customer 006,1,139.14,0.1,125.23,37.2
+ORD-00278,2020-05-18,North,Consumer,Technology,Printer,Customer 029,7,188.58,0.0,1320.06,414.27
+ORD-00279,2020-02-17,East,Corporate,Furniture,Chair,Customer 019,7,115.15,0.0,806.05,163.26
+ORD-00280,2020-10-13,Central,Consumer,Office Supplies,Stapler,Customer 011,7,7.93,0.05,52.73,16.99
+ORD-00281,2020-09-09,North,Consumer,Furniture,Bookcase,Customer 027,5,139.21,0.0,696.05,216.93
+ORD-00282,2020-05-06,West,Corporate,Office Supplies,Stapler,Customer 013,8,7.73,0.05,58.75,24.12
+ORD-00283,2020-07-21,South,Home Office,Furniture,Bookcase,Customer 029,6,136.5,0.2,655.2,64.03
+ORD-00284,2020-03-10,South,Home Office,Office Supplies,Binder,Customer 031,6,10.61,0.1,57.29,6.55
+ORD-00285,2020-05-29,West,Home Office,Furniture,Cabinet,Customer 051,4,164.03,0.05,623.31,104.44
+ORD-00286,2020-07-20,South,Home Office,Technology,Phone,Customer 035,3,511.4,0.15,1304.07,507.84
+ORD-00287,2020-08-24,Central,Consumer,Furniture,Bookcase,Customer 054,2,156.08,0.1,280.94,57.06
+ORD-00288,2020-03-12,West,Consumer,Furniture,Desk,Customer 046,7,287.06,0.0,2009.42,573.25
+ORD-00289,2020-11-02,East,Corporate,Office Supplies,Stapler,Customer 060,7,9.14,0.05,60.78,12.28
+ORD-00290,2020-10-01,East,Consumer,Technology,Monitor,Customer 043,6,158.38,0.15,807.74,310.34
+ORD-00291,2020-11-26,West,Corporate,Furniture,Table,Customer 007,1,179.65,0.02,176.06,46.44
+ORD-00292,2020-09-22,East,Home Office,Office Supplies,Binder,Customer 029,6,11.53,0.2,55.34,11.81
+ORD-00293,2020-09-13,North,Consumer,Furniture,Chair,Customer 019,7,138.17,0.0,967.19,372.54
+ORD-00294,2020-03-13,South,Corporate,Furniture,Desk,Customer 034,8,245.8,0.0,1966.4,567.41
+ORD-00295,2020-12-22,East,Consumer,Furniture,Chair,Customer 052,2,99.38,0.05,188.82,41.18
+ORD-00296,2020-12-12,West,Home Office,Technology,Phone,Customer 012,3,450.8,0.1,1217.16,142.97
+ORD-00297,2020-04-28,West,Home Office,Technology,Monitor,Customer 041,7,173.23,0.2,970.09,199.61
+ORD-00298,2020-04-11,East,Corporate,Furniture,Chair,Customer 046,4,107.29,0.2,343.33,50.6
+ORD-00299,2020-02-02,East,Home Office,Technology,Keyboard,Customer 021,4,34.47,0.05,130.99,27.68
+ORD-00300,2020-09-07,East,Home Office,Furniture,Cabinet,Customer 025,7,180.48,0.05,1200.19,368.34
+ORD-00301,2020-08-22,West,Home Office,Office Supplies,Pen,Customer 059,2,4.25,0.05,8.07,3.04
+ORD-00302,2020-06-05,North,Corporate,Office Supplies,Binder,Customer 033,7,11.65,0.02,79.92,19.55
+ORD-00303,2020-08-04,North,Home Office,Office Supplies,Binder,Customer 036,3,11.96,0.02,35.16,12.69
+ORD-00304,2020-08-18,West,Corporate,Technology,Printer,Customer 009,4,244.97,0.15,832.9,204.78
+ORD-00305,2020-09-10,South,Corporate,Furniture,Table,Customer 032,3,178.45,0.0,535.35,97.02
+ORD-00306,2020-04-22,South,Corporate,Technology,Phone,Customer 019,3,528.51,0.15,1347.7,235.5
+ORD-00307,2020-09-10,East,Consumer,Office Supplies,Paper,Customer 018,6,18.27,0.0,109.62,21.05
+ORD-00308,2020-08-13,East,Corporate,Technology,Monitor,Customer 020,1,176.74,0.05,167.9,25.83
+ORD-00309,2020-02-14,East,Consumer,Technology,Monitor,Customer 052,6,203.4,0.15,1037.34,215.42
+ORD-00310,2020-03-25,West,Consumer,Technology,Laptop,Customer 037,6,657.55,0.15,3353.5,790.99
+ORD-00311,2020-06-14,Central,Corporate,Furniture,Cabinet,Customer 018,2,152.04,0.1,273.67,35.4
+ORD-00312,2020-05-21,Central,Consumer,Office Supplies,Binder,Customer 016,3,12.91,0.02,37.96,7.16
+ORD-00313,2020-12-12,South,Consumer,Office Supplies,Pen,Customer 041,7,3.82,0.0,26.74,6.15
+ORD-00314,2020-02-17,South,Home Office,Furniture,Bookcase,Customer 030,8,131.3,0.0,1050.4,167.36
+ORD-00315,2020-02-17,West,Corporate,Office Supplies,Pen,Customer 055,2,4.43,0.1,7.97,2.71
+ORD-00316,2020-08-07,Central,Corporate,Furniture,Bookcase,Customer 054,5,131.82,0.15,560.23,200.74
+ORD-00317,2020-09-05,West,Home Office,Technology,Laptop,Customer 007,8,536.81,0.02,4208.59,1197.82
+ORD-00318,2020-01-01,Central,Corporate,Technology,Monitor,Customer 057,5,157.9,0.05,750.02,288.38
+ORD-00319,2020-07-03,South,Corporate,Office Supplies,Binder,Customer 004,7,12.54,0.2,70.22,12.65
+ORD-00320,2020-04-29,East,Consumer,Office Supplies,Paper,Customer 001,4,17.85,0.02,69.97,16.72
+ORD-00321,2020-09-22,West,Consumer,Technology,Keyboard,Customer 053,2,41.15,0.1,74.07,14.58
+ORD-00322,2020-09-01,North,Corporate,Technology,Laptop,Customer 007,6,619.01,0.05,3528.36,1310.3
+ORD-00323,2020-03-09,West,Home Office,Technology,Laptop,Customer 034,1,675.81,0.02,662.29,188.73
+ORD-00324,2020-04-19,West,Consumer,Furniture,Cabinet,Customer 044,8,197.68,0.0,1581.44,238.83
+ORD-00325,2020-03-12,West,Home Office,Office Supplies,Storage Box,Customer 023,7,23.33,0.02,160.04,54.84
+ORD-00326,2020-11-26,North,Home Office,Office Supplies,Stapler,Customer 047,5,9.9,0.2,39.6,15.13
+ORD-00327,2020-12-03,Central,Consumer,Office Supplies,Stapler,Customer 033,4,9.8,0.05,37.24,8.14
+ORD-00328,2020-05-02,East,Consumer,Technology,Printer,Customer 041,2,222.24,0.0,444.48,55.09
+ORD-00329,2020-06-11,North,Home Office,Furniture,Bookcase,Customer 035,3,153.24,0.0,459.72,190.78
+ORD-00330,2020-02-04,North,Consumer,Technology,Laptop,Customer 051,7,651.55,0.2,3648.68,642.94
+ORD-00331,2020-07-31,East,Corporate,Technology,Phone,Customer 035,3,441.55,0.05,1258.42,489.27
+ORD-00332,2020-04-14,Central,Consumer,Office Supplies,Pen,Customer 026,2,3.73,0.1,6.71,1.25
+ORD-00333,2020-05-02,North,Consumer,Furniture,Chair,Customer 030,1,111.76,0.2,89.41,17.22
+ORD-00334,2020-03-30,North,Home Office,Technology,Laptop,Customer 011,8,756.01,0.15,5140.87,1245.8
+ORD-00335,2020-05-12,North,Consumer,Office Supplies,Pen,Customer 047,2,4.39,0.0,8.78,2.81
+ORD-00336,2020-08-07,South,Consumer,Furniture,Cabinet,Customer 041,2,174.76,0.15,297.09,86.0
+ORD-00337,2020-09-12,Central,Consumer,Furniture,Desk,Customer 017,2,296.9,0.2,475.04,82.26
+ORD-00338,2020-04-26,West,Consumer,Technology,Laptop,Customer 016,1,643.39,0.1,579.05,74.66
+ORD-00339,2020-04-01,Central,Consumer,Office Supplies,Storage Box,Customer 015,6,22.73,0.2,109.1,32.08
+ORD-00340,2020-02-09,East,Consumer,Office Supplies,Paper,Customer 012,4,19.97,0.0,79.88,10.69
+ORD-00341,2020-02-05,Central,Corporate,Furniture,Bookcase,Customer 006,8,115.2,0.02,903.17,297.61
+ORD-00342,2020-06-04,West,Consumer,Furniture,Bookcase,Customer 038,8,165.09,0.02,1294.31,255.32
+ORD-00343,2020-10-06,West,Consumer,Technology,Laptop,Customer 060,7,538.59,0.15,3204.61,940.79
+ORD-00344,2020-12-21,Central,Corporate,Technology,Printer,Customer 055,5,188.63,0.15,801.68,82.22
+ORD-00345,2020-08-02,East,Consumer,Technology,Keyboard,Customer 006,1,40.31,0.15,34.26,9.37
+ORD-00346,2020-07-09,East,Home Office,Technology,Phone,Customer 007,3,503.71,0.1,1360.02,520.28
+ORD-00347,2020-10-17,North,Home Office,Technology,Monitor,Customer 019,5,202.74,0.1,912.33,177.71
+ORD-00348,2020-06-16,South,Corporate,Technology,Laptop,Customer 013,3,715.51,0.15,1824.55,665.61
+ORD-00349,2020-02-24,North,Corporate,Furniture,Table,Customer 008,6,245.13,0.02,1441.36,405.63
+ORD-00350,2020-08-25,South,Consumer,Technology,Monitor,Customer 052,5,201.15,0.2,804.6,168.17
+ORD-00351,2020-04-20,Central,Corporate,Technology,Laptop,Customer 046,4,759.61,0.1,2734.6,686.28
+ORD-00352,2020-12-12,South,Consumer,Technology,Printer,Customer 055,8,224.43,0.15,1526.12,492.24
+ORD-00353,2020-08-24,North,Consumer,Technology,Laptop,Customer 004,4,563.59,0.1,2028.92,595.14
+ORD-00354,2020-11-18,Central,Consumer,Office Supplies,Stapler,Customer 017,2,7.45,0.0,14.9,5.37
+ORD-00355,2020-11-26,East,Consumer,Technology,Keyboard,Customer 008,1,40.57,0.0,40.57,14.99
+ORD-00356,2020-10-20,East,Home Office,Furniture,Table,Customer 002,7,223.85,0.02,1535.61,477.29
+ORD-00357,2020-04-05,South,Corporate,Technology,Laptop,Customer 040,4,684.46,0.1,2464.06,693.39
+ORD-00358,2020-10-08,East,Consumer,Furniture,Table,Customer 009,7,187.28,0.15,1114.32,359.65
+ORD-00359,2020-10-05,West,Corporate,Office Supplies,Pen,Customer 031,8,3.78,0.15,25.7,6.34
+ORD-00360,2020-07-17,South,Consumer,Furniture,Cabinet,Customer 015,1,199.93,0.05,189.93,75.01
+ORD-00361,2020-08-29,East,Home Office,Technology,Monitor,Customer 007,4,190.16,0.05,722.61,182.38
+ORD-00362,2020-01-29,West,Consumer,Office Supplies,Storage Box,Customer 023,3,22.08,0.15,56.3,17.01
+ORD-00363,2020-12-23,South,Home Office,Technology,Keyboard,Customer 037,3,35.8,0.02,105.25,17.47
+ORD-00364,2020-09-09,East,Consumer,Furniture,Chair,Customer 006,1,108.45,0.02,106.28,43.68
+ORD-00365,2020-09-01,North,Home Office,Technology,Monitor,Customer 022,3,207.14,0.05,590.35,232.97
+ORD-00366,2020-03-16,East,Consumer,Technology,Phone,Customer 056,6,559.58,0.05,3189.61,641.55
+ORD-00367,2020-12-05,South,Consumer,Furniture,Bookcase,Customer 021,3,163.98,0.2,393.55,41.48
+ORD-00368,2020-11-23,Central,Home Office,Furniture,Desk,Customer 046,6,234.1,0.15,1193.91,182.86
+ORD-00369,2020-07-12,South,Home Office,Furniture,Desk,Customer 012,1,302.01,0.15,256.71,71.88
+ORD-00370,2020-10-17,North,Home Office,Furniture,Cabinet,Customer 015,2,202.51,0.02,396.92,126.08
+ORD-00371,2020-02-09,South,Corporate,Technology,Laptop,Customer 053,6,637.51,0.05,3633.81,1270.36
+ORD-00372,2020-12-20,North,Corporate,Technology,Laptop,Customer 004,7,635.54,0.1,4003.9,457.52
+ORD-00373,2020-07-30,East,Corporate,Furniture,Cabinet,Customer 025,2,195.71,0.15,332.71,67.28
+ORD-00374,2020-12-17,South,Corporate,Technology,Laptop,Customer 019,1,607.58,0.0,607.58,241.66
+ORD-00375,2020-03-28,Central,Consumer,Office Supplies,Paper,Customer 036,2,16.95,0.15,28.81,3.73
+ORD-00376,2020-12-26,North,Home Office,Technology,Phone,Customer 057,7,420.75,0.0,2945.25,944.46
+ORD-00377,2020-04-07,South,Home Office,Office Supplies,Stapler,Customer 017,5,8.34,0.0,41.7,16.89
+ORD-00378,2020-10-19,East,Corporate,Technology,Laptop,Customer 024,1,633.06,0.05,601.41,99.43
+ORD-00379,2020-11-16,West,Consumer,Technology,Laptop,Customer 014,3,682.34,0.0,2047.02,568.93
+ORD-00380,2020-02-29,South,Corporate,Furniture,Table,Customer 058,5,179.09,0.15,761.13,214.06
+ORD-00381,2020-07-08,Central,Corporate,Technology,Printer,Customer 003,5,215.23,0.05,1022.34,352.33
+ORD-00382,2020-05-17,East,Consumer,Office Supplies,Paper,Customer 006,6,20.0,0.1,108.0,12.29
+ORD-00383,2020-10-28,South,Consumer,Furniture,Cabinet,Customer 027,8,179.58,0.02,1407.91,385.94
+ORD-00384,2020-02-10,South,Home Office,Technology,Phone,Customer 037,3,414.38,0.1,1118.83,395.1
+ORD-00385,2020-03-26,Central,Consumer,Technology,Laptop,Customer 028,2,764.26,0.1,1375.67,473.81
+ORD-00386,2020-11-17,North,Home Office,Furniture,Bookcase,Customer 059,2,119.19,0.15,202.62,56.39
+ORD-00387,2020-06-15,Central,Home Office,Furniture,Chair,Customer 051,7,103.26,0.02,708.36,263.89
+ORD-00388,2020-10-28,East,Consumer,Technology,Phone,Customer 050,2,529.38,0.15,899.95,120.11
+ORD-00389,2020-07-29,South,Home Office,Furniture,Cabinet,Customer 039,8,145.86,0.05,1108.54,323.26
+ORD-00390,2020-11-12,West,Home Office,Furniture,Chair,Customer 026,6,128.23,0.0,769.38,151.01
+ORD-00391,2020-05-17,Central,Consumer,Furniture,Bookcase,Customer 020,5,157.28,0.2,629.12,116.1
+ORD-00392,2020-04-26,North,Home Office,Furniture,Bookcase,Customer 018,7,145.29,0.0,1017.03,369.81
+ORD-00393,2020-04-18,Central,Corporate,Office Supplies,Storage Box,Customer 049,6,27.89,0.15,142.24,22.77
+ORD-00394,2020-02-03,South,Home Office,Furniture,Desk,Customer 050,1,229.46,0.02,224.87,37.31
+ORD-00395,2020-05-07,North,Consumer,Furniture,Desk,Customer 018,6,290.28,0.15,1480.43,412.18
+ORD-00396,2020-03-04,West,Consumer,Furniture,Table,Customer 039,8,185.63,0.1,1336.54,305.98
+ORD-00397,2020-06-28,South,Corporate,Office Supplies,Paper,Customer 019,1,17.26,0.02,16.91,2.72
+ORD-00398,2020-04-19,Central,Home Office,Technology,Monitor,Customer 018,7,180.86,0.2,1012.82,392.3
+ORD-00399,2020-03-08,West,Home Office,Technology,Monitor,Customer 017,5,193.79,0.2,775.16,152.84
+ORD-00400,2020-08-04,Central,Corporate,Furniture,Bookcase,Customer 014,8,130.03,0.15,884.2,132.81
+ORD-00401,2020-07-22,East,Consumer,Office Supplies,Pen,Customer 036,5,3.71,0.0,18.55,5.11
+ORD-00402,2020-06-21,Central,Home Office,Furniture,Bookcase,Customer 017,5,124.29,0.15,528.23,88.67
+ORD-00403,2020-01-30,West,Home Office,Furniture,Bookcase,Customer 044,3,151.15,0.2,362.76,87.35
+ORD-00404,2020-05-31,South,Corporate,Furniture,Table,Customer 048,1,216.28,0.15,183.84,28.07
+ORD-00405,2020-06-24,West,Consumer,Office Supplies,Stapler,Customer 041,8,10.32,0.2,66.05,18.66
+ORD-00406,2020-06-02,Central,Home Office,Office Supplies,Binder,Customer 019,2,11.87,0.2,18.99,5.93
+ORD-00407,2020-10-13,West,Consumer,Office Supplies,Pen,Customer 042,2,3.6,0.02,7.06,1.37
+ORD-00408,2020-06-06,East,Corporate,Furniture,Bookcase,Customer 038,5,138.17,0.0,690.85,192.64
+ORD-00409,2020-11-20,East,Home Office,Technology,Printer,Customer 057,4,220.04,0.2,704.13,193.99
+ORD-00410,2020-06-01,South,Consumer,Technology,Monitor,Customer 022,7,211.57,0.1,1332.89,482.55
+ORD-00411,2020-04-02,West,Corporate,Furniture,Desk,Customer 021,1,213.64,0.05,202.96,70.97
+ORD-00412,2020-03-27,East,Consumer,Furniture,Chair,Customer 009,7,125.77,0.1,792.35,218.92
+ORD-00413,2020-09-01,South,Consumer,Office Supplies,Binder,Customer 047,6,13.94,0.05,79.46,14.74
+ORD-00414,2020-09-28,North,Home Office,Technology,Monitor,Customer 015,6,167.82,0.0,1006.92,307.05
+ORD-00415,2020-10-28,South,Consumer,Technology,Keyboard,Customer 019,8,37.87,0.15,257.52,61.87
+ORD-00416,2020-08-10,Central,Consumer,Furniture,Table,Customer 023,4,184.67,0.1,664.81,265.43
+ORD-00417,2020-04-24,West,Consumer,Technology,Laptop,Customer 038,3,561.82,0.2,1348.37,262.71
+ORD-00418,2020-01-20,South,Home Office,Furniture,Cabinet,Customer 040,1,180.92,0.0,180.92,40.06
+ORD-00419,2020-11-30,Central,Consumer,Office Supplies,Paper,Customer 027,8,17.22,0.15,117.1,37.67
+ORD-00420,2020-12-25,North,Home Office,Office Supplies,Paper,Customer 020,7,19.05,0.2,106.68,24.95
+ORD-00421,2020-11-14,West,Consumer,Furniture,Chair,Customer 033,2,110.61,0.0,221.22,59.88
+ORD-00422,2020-11-07,North,Corporate,Office Supplies,Binder,Customer 023,7,11.12,0.0,77.84,19.89
+ORD-00423,2020-04-16,West,Corporate,Furniture,Desk,Customer 001,1,276.06,0.0,276.06,46.77
+ORD-00424,2020-12-08,East,Consumer,Office Supplies,Paper,Customer 047,2,20.62,0.2,32.99,10.58
+ORD-00425,2020-05-31,South,Consumer,Technology,Monitor,Customer 056,1,202.83,0.05,192.69,33.15
+ORD-00426,2020-06-09,East,Consumer,Technology,Laptop,Customer 001,3,688.23,0.02,2023.4,644.25
+ORD-00427,2020-08-12,Central,Corporate,Office Supplies,Paper,Customer 024,6,15.94,0.1,86.08,24.53
+ORD-00428,2020-08-21,South,Corporate,Office Supplies,Storage Box,Customer 052,7,26.34,0.02,180.69,69.22
+ORD-00429,2020-12-22,West,Consumer,Technology,Printer,Customer 059,8,243.94,0.2,1561.22,403.66
+ORD-00430,2020-11-08,South,Corporate,Office Supplies,Paper,Customer 056,3,17.89,0.1,48.3,17.93
+ORD-00431,2020-07-29,East,Consumer,Furniture,Bookcase,Customer 001,4,164.09,0.2,525.09,67.24
+ORD-00432,2020-09-22,East,Home Office,Office Supplies,Paper,Customer 028,4,17.88,0.2,57.22,10.71
+ORD-00433,2020-07-16,North,Home Office,Office Supplies,Paper,Customer 001,3,18.04,0.1,48.71,7.28
+ORD-00434,2020-03-25,North,Corporate,Furniture,Desk,Customer 022,5,217.91,0.02,1067.76,268.92
+ORD-00435,2020-07-12,South,Consumer,Technology,Printer,Customer 029,8,187.37,0.1,1349.06,365.43
+ORD-00436,2020-03-01,Central,Home Office,Office Supplies,Paper,Customer 007,7,17.43,0.15,103.71,24.14
+ORD-00437,2020-02-16,West,Home Office,Office Supplies,Pen,Customer 057,4,4.22,0.1,15.19,1.82
+ORD-00438,2020-07-05,Central,Consumer,Furniture,Bookcase,Customer 036,8,150.92,0.05,1146.99,226.79
+ORD-00439,2020-02-28,North,Home Office,Technology,Laptop,Customer 022,6,727.19,0.05,4144.98,1028.75
+ORD-00440,2020-07-10,West,Consumer,Technology,Printer,Customer 009,7,188.87,0.15,1123.78,380.65
+ORD-00441,2020-03-02,Central,Corporate,Technology,Printer,Customer 053,4,237.17,0.0,948.68,182.96
+ORD-00442,2020-01-24,Central,Home Office,Office Supplies,Paper,Customer 050,8,17.72,0.15,120.5,13.33
+ORD-00443,2020-03-09,Central,Consumer,Office Supplies,Paper,Customer 036,7,20.2,0.1,127.26,16.25
+ORD-00444,2020-03-31,West,Consumer,Office Supplies,Binder,Customer 007,7,12.68,0.15,75.45,10.01
+ORD-00445,2020-09-15,Central,Corporate,Office Supplies,Binder,Customer 018,7,14.0,0.05,93.1,25.76
+ORD-00446,2020-03-09,North,Home Office,Office Supplies,Stapler,Customer 020,6,9.69,0.15,49.42,10.27
+ORD-00447,2020-04-12,North,Home Office,Furniture,Bookcase,Customer 059,3,164.26,0.2,394.22,38.42
+ORD-00448,2020-04-01,East,Home Office,Office Supplies,Pen,Customer 046,2,4.38,0.15,7.45,1.89
+ORD-00449,2020-10-19,Central,Home Office,Furniture,Cabinet,Customer 019,7,194.42,0.15,1156.8,422.88
+ORD-00450,2020-07-14,North,Home Office,Technology,Monitor,Customer 018,3,211.33,0.2,507.19,159.68
+ORD-00451,2020-02-01,West,Corporate,Technology,Phone,Customer 003,6,534.26,0.0,3205.56,753.84
+ORD-00452,2020-12-11,West,Consumer,Office Supplies,Stapler,Customer 025,4,9.04,0.2,28.93,8.79
+ORD-00453,2020-12-06,North,Corporate,Furniture,Table,Customer 051,6,245.22,0.0,1471.32,612.23
+ORD-00454,2020-05-08,North,Corporate,Technology,Keyboard,Customer 049,4,38.48,0.02,150.84,49.59
+ORD-00455,2020-03-31,Central,Consumer,Technology,Monitor,Customer 048,2,172.04,0.1,309.67,99.49
+ORD-00456,2020-05-15,North,Home Office,Furniture,Chair,Customer 022,8,129.06,0.02,1011.83,409.81
+ORD-00457,2020-06-14,East,Home Office,Office Supplies,Pen,Customer 032,6,3.38,0.2,16.22,4.78
+ORD-00458,2020-04-22,Central,Home Office,Technology,Phone,Customer 011,7,487.44,0.1,3070.87,1159.0
+ORD-00459,2020-04-23,Central,Home Office,Furniture,Bookcase,Customer 024,5,125.81,0.15,534.69,127.44
+ORD-00460,2020-10-14,Central,Home Office,Technology,Laptop,Customer 043,6,637.29,0.2,3058.99,629.81
+ORD-00461,2020-11-14,South,Consumer,Office Supplies,Pen,Customer 025,2,3.84,0.15,6.53,1.18
+ORD-00462,2020-01-13,Central,Corporate,Office Supplies,Stapler,Customer 029,8,7.52,0.2,48.13,15.99
+ORD-00463,2020-09-20,North,Consumer,Technology,Phone,Customer 035,1,501.93,0.02,491.89,106.2
+ORD-00464,2020-04-19,Central,Corporate,Technology,Monitor,Customer 035,7,189.5,0.0,1326.5,259.9
+ORD-00465,2020-03-19,North,Home Office,Furniture,Chair,Customer 006,2,100.74,0.05,191.41,46.91
+ORD-00466,2020-10-21,Central,Corporate,Furniture,Table,Customer 029,7,204.94,0.0,1434.58,434.89
+ORD-00467,2020-03-01,East,Home Office,Office Supplies,Stapler,Customer 005,1,9.65,0.0,9.65,3.02
+ORD-00468,2020-09-14,North,Home Office,Furniture,Cabinet,Customer 006,5,191.71,0.1,862.7,250.68
+ORD-00469,2020-12-04,North,Consumer,Office Supplies,Binder,Customer 009,7,13.28,0.15,79.02,24.42
+ORD-00470,2020-11-20,North,Home Office,Office Supplies,Pen,Customer 001,3,3.46,0.0,10.38,2.58
+ORD-00471,2020-07-20,East,Consumer,Furniture,Desk,Customer 048,6,233.02,0.2,1118.5,150.51
+ORD-00472,2020-03-13,North,Consumer,Office Supplies,Pen,Customer 013,2,3.54,0.15,6.02,0.85
+ORD-00473,2020-10-08,East,Home Office,Technology,Keyboard,Customer 043,2,31.86,0.02,62.45,12.45
+ORD-00474,2020-09-06,Central,Corporate,Technology,Monitor,Customer 007,5,187.74,0.02,919.93,295.91
+ORD-00475,2020-08-18,South,Home Office,Furniture,Cabinet,Customer 010,6,194.39,0.1,1049.71,372.03
+ORD-00476,2020-06-09,South,Consumer,Office Supplies,Storage Box,Customer 018,6,21.71,0.2,104.21,30.28
+ORD-00477,2020-09-02,East,Corporate,Furniture,Table,Customer 036,2,185.49,0.15,315.33,117.59
+ORD-00478,2020-05-23,Central,Consumer,Office Supplies,Binder,Customer 017,2,12.98,0.0,25.96,4.29
+ORD-00479,2020-11-19,North,Home Office,Office Supplies,Storage Box,Customer 050,4,28.66,0.15,97.44,31.11
+ORD-00480,2020-10-03,East,Consumer,Furniture,Table,Customer 015,5,182.32,0.15,774.86,189.36
+ORD-00481,2020-07-22,South,Consumer,Office Supplies,Binder,Customer 055,3,13.11,0.02,38.54,10.91
+ORD-00482,2020-04-01,East,Home Office,Office Supplies,Binder,Customer 048,8,13.9,0.0,111.2,39.4
+ORD-00483,2020-09-06,South,Corporate,Furniture,Desk,Customer 003,4,261.67,0.05,994.35,294.4
+ORD-00484,2020-08-20,Central,Consumer,Office Supplies,Pen,Customer 007,5,4.48,0.05,21.28,5.08
+ORD-00485,2020-10-18,North,Home Office,Furniture,Bookcase,Customer 038,2,140.84,0.1,253.51,28.7
+ORD-00486,2020-04-24,East,Corporate,Furniture,Table,Customer 051,8,239.27,0.0,1914.16,515.77
+ORD-00487,2020-03-12,East,Consumer,Technology,Phone,Customer 042,5,430.15,0.02,2107.74,779.43
+ORD-00488,2020-11-04,West,Consumer,Office Supplies,Binder,Customer 027,6,12.95,0.1,69.93,14.16
+ORD-00489,2020-09-02,North,Consumer,Office Supplies,Storage Box,Customer 002,4,20.89,0.15,71.03,15.61
+ORD-00490,2020-03-09,West,Consumer,Office Supplies,Binder,Customer 004,3,10.96,0.02,32.22,8.44
+ORD-00491,2020-07-26,East,Home Office,Office Supplies,Paper,Customer 057,5,20.9,0.02,102.41,28.9
+ORD-00492,2020-08-29,Central,Consumer,Technology,Printer,Customer 039,3,243.33,0.02,715.39,164.57
+ORD-00493,2020-09-18,South,Home Office,Office Supplies,Pen,Customer 060,8,4.14,0.0,33.12,11.63
+ORD-00494,2020-07-16,North,Consumer,Technology,Phone,Customer 056,7,536.42,0.15,3191.7,1176.49
+ORD-00495,2020-08-31,Central,Home Office,Technology,Phone,Customer 033,2,409.7,0.2,655.52,230.02
+ORD-00496,2020-11-04,East,Consumer,Office Supplies,Storage Box,Customer 034,7,23.83,0.0,166.81,35.15
+ORD-00497,2020-08-07,South,Corporate,Furniture,Bookcase,Customer 038,2,136.24,0.05,258.86,69.73
+ORD-00498,2020-04-29,Central,Consumer,Furniture,Cabinet,Customer 057,7,159.74,0.0,1118.18,231.75
+ORD-00499,2020-01-04,East,Consumer,Office Supplies,Paper,Customer 025,4,19.22,0.05,73.04,21.17
+ORD-00500,2020-02-24,North,Home Office,Office Supplies,Pen,Customer 017,7,4.09,0.15,24.34,7.66
+ORD-00501,2020-12-14,South,Consumer,Furniture,Cabinet,Customer 051,8,154.76,0.15,1052.37,243.13
+ORD-00502,2020-05-09,Central,Home Office,Furniture,Table,Customer 048,3,236.84,0.2,568.42,201.38
+ORD-00503,2020-04-27,East,Home Office,Technology,Laptop,Customer 014,7,716.94,0.15,4265.79,909.86
+ORD-00504,2020-12-16,West,Consumer,Furniture,Chair,Customer 052,2,133.96,0.1,241.13,30.68
+ORD-00505,2020-08-10,North,Corporate,Technology,Keyboard,Customer 006,1,37.83,0.1,34.05,7.52
+ORD-00506,2020-09-23,South,Home Office,Technology,Monitor,Customer 041,8,176.05,0.02,1380.23,223.36
+ORD-00507,2020-09-22,South,Consumer,Office Supplies,Stapler,Customer 034,4,9.37,0.2,29.98,11.37
+ORD-00508,2020-05-02,West,Consumer,Technology,Keyboard,Customer 050,7,33.15,0.1,208.84,59.18
+ORD-00509,2020-04-12,East,Home Office,Office Supplies,Paper,Customer 059,2,18.32,0.2,29.31,4.13
+ORD-00510,2020-10-25,South,Corporate,Technology,Phone,Customer 013,8,554.25,0.15,3768.9,1492.88
+ORD-00511,2020-03-30,South,Consumer,Office Supplies,Paper,Customer 033,5,16.96,0.0,84.8,15.19
+ORD-00512,2020-05-11,Central,Home Office,Furniture,Table,Customer 025,8,230.41,0.05,1751.12,217.36
+ORD-00513,2020-08-22,West,Home Office,Technology,Printer,Customer 008,5,185.75,0.2,743.0,113.98
+ORD-00514,2020-04-22,West,Consumer,Furniture,Table,Customer 023,1,225.18,0.05,213.92,72.31
+ORD-00515,2020-02-17,South,Home Office,Furniture,Chair,Customer 036,3,118.99,0.05,339.12,117.65
+ORD-00516,2020-10-20,South,Home Office,Office Supplies,Binder,Customer 032,4,10.85,0.02,42.53,6.6
+ORD-00517,2020-04-15,South,Consumer,Office Supplies,Pen,Customer 010,2,3.45,0.0,6.9,1.5
+ORD-00518,2020-12-05,East,Consumer,Office Supplies,Paper,Customer 055,8,17.17,0.05,130.49,34.55
+ORD-00519,2020-10-21,Central,Corporate,Technology,Phone,Customer 018,7,431.98,0.15,2570.28,922.8
+ORD-00520,2020-09-26,West,Corporate,Office Supplies,Paper,Customer 033,6,17.31,0.2,83.09,13.06
+ORD-00521,2020-08-22,Central,Home Office,Office Supplies,Storage Box,Customer 021,1,20.61,0.02,20.2,6.12
+ORD-00522,2020-02-21,South,Home Office,Furniture,Desk,Customer 036,5,235.4,0.1,1059.3,124.41
+ORD-00523,2020-06-24,South,Corporate,Furniture,Desk,Customer 027,6,247.37,0.1,1335.8,428.94
+ORD-00524,2020-04-02,East,Home Office,Office Supplies,Binder,Customer 053,2,12.95,0.02,25.38,6.36
+ORD-00525,2020-07-14,North,Home Office,Technology,Printer,Customer 052,1,194.39,0.1,174.95,63.8
+ORD-00526,2020-11-18,East,Home Office,Furniture,Table,Customer 020,5,214.7,0.15,912.48,349.65
+ORD-00527,2020-02-20,West,Consumer,Technology,Keyboard,Customer 031,2,34.37,0.05,65.3,21.85
+ORD-00528,2020-07-03,East,Corporate,Furniture,Chair,Customer 027,2,113.57,0.2,181.71,18.36
+ORD-00529,2020-04-11,East,Home Office,Office Supplies,Stapler,Customer 012,5,8.53,0.2,34.12,8.08
+ORD-00530,2020-08-16,Central,Corporate,Office Supplies,Pen,Customer 030,3,4.53,0.2,10.87,1.61
+ORD-00531,2020-06-21,East,Home Office,Office Supplies,Storage Box,Customer 055,2,21.21,0.05,40.3,13.86
+ORD-00532,2020-06-11,West,Home Office,Furniture,Cabinet,Customer 042,7,160.59,0.1,1011.72,172.71
+ORD-00533,2020-07-04,West,Home Office,Furniture,Table,Customer 011,3,236.78,0.02,696.13,138.3
+ORD-00534,2020-12-04,South,Home Office,Office Supplies,Paper,Customer 014,3,17.33,0.0,51.99,20.84
+ORD-00535,2020-08-30,East,Consumer,Furniture,Cabinet,Customer 049,2,150.05,0.15,255.09,89.52
+ORD-00536,2020-12-01,Central,Corporate,Furniture,Desk,Customer 016,5,254.68,0.02,1247.93,471.24
+ORD-00537,2020-03-28,North,Home Office,Furniture,Bookcase,Customer 056,8,138.35,0.15,940.78,110.11
+ORD-00538,2020-10-07,East,Home Office,Office Supplies,Binder,Customer 038,8,12.57,0.2,80.45,10.2
+ORD-00539,2020-08-10,East,Home Office,Office Supplies,Pen,Customer 059,6,3.97,0.02,23.34,4.1
+ORD-00540,2020-08-14,South,Corporate,Furniture,Desk,Customer 020,1,213.21,0.02,208.95,65.58
+ORD-00541,2020-08-28,East,Home Office,Furniture,Table,Customer 020,1,230.1,0.05,218.59,51.02
+ORD-00542,2020-01-04,East,Consumer,Furniture,Cabinet,Customer 028,7,159.24,0.2,891.74,150.58
+ORD-00543,2020-07-18,Central,Consumer,Furniture,Chair,Customer 028,4,120.72,0.15,410.45,63.71
+ORD-00544,2020-12-16,South,Home Office,Office Supplies,Stapler,Customer 052,5,8.72,0.0,43.6,15.93
+ORD-00545,2020-05-28,North,Corporate,Office Supplies,Storage Box,Customer 018,8,22.19,0.0,177.52,66.46
+ORD-00546,2020-09-30,North,Consumer,Furniture,Bookcase,Customer 009,8,151.45,0.02,1187.37,463.0
+ORD-00547,2020-01-08,East,Corporate,Furniture,Bookcase,Customer 051,8,165.1,0.1,1188.72,232.89
+ORD-00548,2020-01-17,South,Consumer,Technology,Keyboard,Customer 050,7,29.6,0.1,186.48,65.36
+ORD-00549,2020-05-08,West,Consumer,Technology,Monitor,Customer 025,8,163.62,0.0,1308.96,471.55
+ORD-00550,2020-02-18,East,Consumer,Furniture,Table,Customer 044,5,242.98,0.02,1190.6,271.76
+ORD-00551,2020-01-22,West,Home Office,Office Supplies,Paper,Customer 017,8,18.9,0.02,148.18,45.77
+ORD-00552,2020-01-27,Central,Consumer,Technology,Monitor,Customer 041,7,168.63,0.02,1156.8,206.7
+ORD-00553,2020-10-26,North,Consumer,Technology,Laptop,Customer 038,8,694.09,0.02,5441.67,1662.87
+ORD-00554,2020-02-15,South,Corporate,Technology,Phone,Customer 022,1,403.93,0.2,323.14,111.1
+ORD-00555,2020-10-01,West,Consumer,Furniture,Desk,Customer 021,6,288.6,0.1,1558.44,288.38
+ORD-00556,2020-01-11,West,Corporate,Office Supplies,Binder,Customer 017,1,11.94,0.1,10.75,2.55
+ORD-00557,2020-10-04,West,Consumer,Office Supplies,Binder,Customer 035,6,11.24,0.1,60.7,19.57
+ORD-00558,2020-11-02,Central,Home Office,Technology,Laptop,Customer 034,3,638.16,0.05,1818.76,454.72
+ORD-00559,2020-08-20,North,Home Office,Office Supplies,Storage Box,Customer 047,3,28.45,0.15,72.55,10.19
+ORD-00560,2020-11-13,South,Home Office,Technology,Phone,Customer 053,7,426.41,0.2,2387.9,574.85
+ORD-00561,2020-10-09,North,Corporate,Furniture,Table,Customer 042,6,180.55,0.15,920.81,184.01
+ORD-00562,2020-01-23,Central,Consumer,Technology,Laptop,Customer 013,2,646.58,0.0,1293.16,530.78
+ORD-00563,2020-11-24,Central,Home Office,Furniture,Cabinet,Customer 040,5,146.59,0.02,718.29,168.95
+ORD-00564,2020-02-06,North,Consumer,Office Supplies,Storage Box,Customer 060,2,24.71,0.2,39.54,14.7
+ORD-00565,2020-10-12,West,Corporate,Furniture,Chair,Customer 053,5,121.25,0.2,485.0,178.91
+ORD-00566,2020-06-04,North,Consumer,Office Supplies,Paper,Customer 007,4,18.21,0.02,71.38,25.63
+ORD-00567,2020-12-02,South,Home Office,Technology,Phone,Customer 048,7,522.53,0.2,2926.17,635.07
+ORD-00568,2020-12-11,East,Home Office,Furniture,Chair,Customer 011,3,122.16,0.15,311.51,92.28
+ORD-00569,2020-03-21,East,Home Office,Furniture,Bookcase,Customer 058,6,142.52,0.05,812.36,129.2
+ORD-00570,2020-07-30,West,Corporate,Office Supplies,Pen,Customer 039,4,4.09,0.02,16.03,4.88
+ORD-00571,2020-10-08,Central,Corporate,Furniture,Table,Customer 029,7,172.21,0.0,1205.47,150.82
+ORD-00572,2020-11-01,North,Consumer,Furniture,Chair,Customer 020,4,107.68,0.05,409.18,166.12
+ORD-00573,2020-12-19,Central,Home Office,Office Supplies,Stapler,Customer 037,3,7.69,0.1,20.76,6.19
+ORD-00574,2020-03-11,South,Home Office,Technology,Monitor,Customer 017,5,153.56,0.1,691.02,161.89
+ORD-00575,2020-04-21,West,Home Office,Furniture,Table,Customer 012,8,234.62,0.2,1501.57,269.0
+ORD-00576,2020-02-18,East,Corporate,Technology,Phone,Customer 025,2,528.41,0.05,1003.98,309.35
+ORD-00577,2020-08-10,South,Consumer,Technology,Phone,Customer 060,1,503.14,0.2,402.51,110.79
+ORD-00578,2020-06-05,East,Corporate,Office Supplies,Stapler,Customer 010,6,9.01,0.02,52.98,19.66
+ORD-00579,2020-12-10,West,Corporate,Furniture,Cabinet,Customer 037,2,157.49,0.05,299.23,52.84
+ORD-00580,2020-03-16,North,Consumer,Furniture,Cabinet,Customer 048,1,178.03,0.05,169.13,65.45
+ORD-00581,2020-09-13,East,Home Office,Technology,Monitor,Customer 031,4,179.21,0.2,573.47,125.36
+ORD-00582,2020-10-14,West,Home Office,Office Supplies,Binder,Customer 016,2,10.99,0.1,19.78,6.09
+ORD-00583,2020-10-21,North,Home Office,Furniture,Table,Customer 024,6,186.6,0.05,1063.62,249.25
+ORD-00584,2020-01-13,West,Consumer,Furniture,Cabinet,Customer 053,8,182.76,0.1,1315.87,515.21
+ORD-00585,2020-04-29,North,Corporate,Technology,Laptop,Customer 008,1,589.87,0.15,501.39,59.91
+ORD-00586,2020-05-27,North,Home Office,Technology,Keyboard,Customer 029,8,28.99,0.02,227.28,44.32
+ORD-00587,2020-04-18,North,Home Office,Furniture,Cabinet,Customer 031,3,187.29,0.2,449.5,172.83
+ORD-00588,2020-10-25,Central,Home Office,Technology,Keyboard,Customer 011,1,32.28,0.2,25.82,5.28
+ORD-00589,2020-01-28,East,Consumer,Technology,Printer,Customer 043,5,232.91,0.2,931.64,262.66
+ORD-00590,2020-02-25,North,Home Office,Furniture,Desk,Customer 025,2,297.8,0.1,536.04,77.71
+ORD-00591,2020-09-29,North,Consumer,Office Supplies,Storage Box,Customer 036,1,20.86,0.15,17.73,5.43
+ORD-00592,2020-09-07,South,Consumer,Technology,Keyboard,Customer 044,6,33.18,0.05,189.13,64.61
+ORD-00593,2020-09-13,South,Consumer,Office Supplies,Pen,Customer 057,7,4.56,0.0,31.92,4.37
+ORD-00594,2020-05-23,South,Corporate,Furniture,Desk,Customer 006,7,261.94,0.2,1466.86,302.56
+ORD-00595,2020-11-16,West,Corporate,Technology,Phone,Customer 010,7,561.31,0.15,3339.79,997.64
+ORD-00596,2020-10-04,North,Home Office,Technology,Phone,Customer 035,4,542.66,0.05,2062.11,424.67
+ORD-00597,2020-09-25,Central,Corporate,Technology,Phone,Customer 059,3,448.46,0.15,1143.57,271.73
+ORD-00598,2020-03-01,North,Consumer,Office Supplies,Paper,Customer 049,6,20.46,0.1,110.48,12.89
+ORD-00599,2020-06-04,East,Home Office,Office Supplies,Pen,Customer 010,4,3.43,0.02,13.45,5.5
+ORD-00600,2020-11-09,West,Home Office,Office Supplies,Stapler,Customer 015,4,8.13,0.0,32.52,10.15
+ORD-00601,2020-12-18,West,Consumer,Office Supplies,Stapler,Customer 031,6,7.98,0.1,43.09,11.1
+ORD-00602,2020-03-11,North,Consumer,Technology,Printer,Customer 049,1,253.69,0.1,228.32,77.23
+ORD-00603,2020-12-09,Central,Consumer,Technology,Monitor,Customer 060,8,203.79,0.1,1467.29,291.46
+ORD-00604,2020-08-22,Central,Corporate,Furniture,Chair,Customer 039,7,129.51,0.1,815.91,180.76
+ORD-00605,2020-10-19,East,Home Office,Office Supplies,Paper,Customer 034,2,17.69,0.0,35.38,5.54
+ORD-00606,2020-05-05,East,Corporate,Office Supplies,Paper,Customer 036,7,18.1,0.2,101.36,10.26
+ORD-00607,2020-04-07,South,Corporate,Furniture,Bookcase,Customer 030,3,136.09,0.15,347.03,42.26
+ORD-00608,2020-12-19,East,Consumer,Furniture,Table,Customer 006,2,185.79,0.15,315.84,36.68
+ORD-00609,2020-12-22,East,Corporate,Furniture,Bookcase,Customer 029,1,123.82,0.15,105.25,13.53
+ORD-00610,2020-04-13,Central,Consumer,Furniture,Bookcase,Customer 045,3,151.01,0.0,453.03,177.88
+ORD-00611,2020-12-27,East,Corporate,Technology,Phone,Customer 046,7,519.2,0.15,3089.24,660.72
+ORD-00612,2020-03-22,South,Corporate,Technology,Monitor,Customer 059,6,184.24,0.2,884.35,116.03
+ORD-00613,2020-03-24,Central,Consumer,Office Supplies,Paper,Customer 027,5,16.77,0.1,75.47,24.03
+ORD-00614,2020-04-02,North,Consumer,Technology,Laptop,Customer 040,5,535.86,0.1,2411.37,357.79
+ORD-00615,2020-10-05,West,Home Office,Furniture,Desk,Customer 014,8,255.67,0.1,1840.82,701.68
+ORD-00616,2020-11-03,North,Home Office,Furniture,Cabinet,Customer 041,4,146.58,0.02,574.59,230.11
+ORD-00617,2020-06-27,North,Consumer,Office Supplies,Stapler,Customer 054,5,8.45,0.0,42.25,17.12
+ORD-00618,2020-08-01,Central,Consumer,Office Supplies,Pen,Customer 040,3,4.67,0.2,11.21,2.42
+ORD-00619,2020-01-19,North,Corporate,Furniture,Bookcase,Customer 058,7,156.14,0.1,983.68,149.53
+ORD-00620,2020-02-03,South,Consumer,Technology,Keyboard,Customer 022,7,35.31,0.2,197.74,64.72
+ORD-00621,2020-01-30,North,Home Office,Office Supplies,Stapler,Customer 006,8,9.73,0.15,66.16,7.76
+ORD-00622,2020-12-27,South,Home Office,Furniture,Bookcase,Customer 034,6,161.53,0.15,823.8,188.41
+ORD-00623,2020-09-23,West,Corporate,Furniture,Desk,Customer 057,4,279.52,0.02,1095.72,456.4
+ORD-00624,2020-01-13,East,Consumer,Office Supplies,Binder,Customer 052,7,11.63,0.05,77.34,23.79
+ORD-00625,2020-11-22,North,Home Office,Technology,Keyboard,Customer 017,2,32.58,0.15,55.39,12.88
+ORD-00626,2020-01-04,North,Corporate,Furniture,Table,Customer 047,1,235.1,0.02,230.4,73.23
+ORD-00627,2020-06-22,Central,Corporate,Furniture,Chair,Customer 042,3,119.2,0.2,286.08,72.04
+ORD-00628,2020-10-01,Central,Corporate,Furniture,Chair,Customer 054,5,122.81,0.2,491.24,145.09
+ORD-00629,2020-10-01,North,Home Office,Office Supplies,Pen,Customer 052,6,3.38,0.02,19.87,6.61
+ORD-00630,2020-01-16,South,Corporate,Office Supplies,Stapler,Customer 054,3,9.23,0.1,24.92,8.69
+ORD-00631,2020-02-29,Central,Corporate,Office Supplies,Pen,Customer 046,1,3.67,0.0,3.67,0.99
+ORD-00632,2020-05-01,South,Corporate,Technology,Phone,Customer 020,3,412.99,0.0,1238.97,231.27
+ORD-00633,2020-02-17,East,Consumer,Furniture,Cabinet,Customer 010,4,164.93,0.1,593.75,110.0
+ORD-00634,2020-09-25,South,Corporate,Technology,Laptop,Customer 053,3,581.01,0.0,1743.03,491.86
+ORD-00635,2020-12-31,Central,Consumer,Technology,Keyboard,Customer 060,1,37.36,0.15,31.76,4.32
+ORD-00636,2020-06-19,East,Consumer,Technology,Phone,Customer 050,5,397.48,0.05,1888.03,416.96
+ORD-00637,2020-04-17,South,Consumer,Furniture,Bookcase,Customer 035,6,153.75,0.2,738.0,261.77
+ORD-00638,2020-03-17,North,Consumer,Technology,Phone,Customer 036,2,429.3,0.05,815.67,202.03
+ORD-00639,2020-05-18,North,Home Office,Furniture,Cabinet,Customer 016,3,147.99,0.15,377.37,48.99
+ORD-00640,2020-10-03,East,Consumer,Technology,Printer,Customer 058,1,188.79,0.0,188.79,74.41
+ORD-00641,2020-07-19,North,Home Office,Office Supplies,Storage Box,Customer 040,6,23.31,0.02,137.06,27.84
+ORD-00642,2020-12-09,West,Consumer,Furniture,Cabinet,Customer 009,2,194.71,0.2,311.54,77.73
+ORD-00643,2020-08-21,South,Home Office,Office Supplies,Storage Box,Customer 031,4,29.03,0.02,113.8,18.06
+ORD-00644,2020-11-11,South,Corporate,Furniture,Desk,Customer 045,6,287.03,0.05,1636.07,452.4
+ORD-00645,2020-01-16,North,Consumer,Furniture,Table,Customer 030,3,193.54,0.05,551.59,127.51
+ORD-00646,2020-03-06,East,Corporate,Office Supplies,Paper,Customer 021,2,19.89,0.15,33.81,8.76
+ORD-00647,2020-10-29,South,Home Office,Technology,Phone,Customer 011,8,459.92,0.05,3495.39,1223.49
+ORD-00648,2020-12-21,East,Corporate,Office Supplies,Pen,Customer 035,4,3.53,0.2,11.3,4.14
+ORD-00649,2020-12-30,East,Corporate,Technology,Phone,Customer 039,8,449.83,0.0,3598.64,623.98
+ORD-00650,2020-03-31,South,Corporate,Technology,Phone,Customer 007,7,450.18,0.2,2521.01,483.91
+ORD-00651,2020-02-16,North,Consumer,Office Supplies,Paper,Customer 049,3,19.04,0.1,51.41,12.63
+ORD-00652,2020-07-18,West,Corporate,Technology,Monitor,Customer 044,6,167.02,0.2,801.7,239.42
+ORD-00653,2020-08-10,West,Corporate,Technology,Phone,Customer 001,7,540.07,0.05,3591.47,1414.24
+ORD-00654,2020-10-08,Central,Consumer,Office Supplies,Stapler,Customer 053,6,7.74,0.05,44.12,6.74
+ORD-00655,2020-04-30,East,Home Office,Furniture,Bookcase,Customer 046,7,135.26,0.1,852.14,205.76
+ORD-00656,2020-12-05,North,Consumer,Technology,Phone,Customer 025,6,538.75,0.02,3167.85,1046.84
+ORD-00657,2020-12-09,North,Consumer,Technology,Laptop,Customer 010,8,686.95,0.02,5385.69,2109.04
+ORD-00658,2020-11-24,West,Corporate,Office Supplies,Stapler,Customer 060,7,9.4,0.1,59.22,14.93
+ORD-00659,2020-10-09,Central,Corporate,Furniture,Desk,Customer 012,7,269.79,0.15,1605.25,398.19
+ORD-00660,2020-05-01,West,Corporate,Furniture,Cabinet,Customer 037,6,145.61,0.0,873.66,218.03
+ORD-00661,2020-12-26,South,Home Office,Furniture,Chair,Customer 010,5,118.49,0.0,592.45,155.81
+ORD-00662,2020-11-08,North,Corporate,Office Supplies,Paper,Customer 044,5,18.73,0.05,88.97,22.42
+ORD-00663,2020-01-06,East,Home Office,Furniture,Cabinet,Customer 047,6,170.02,0.05,969.11,315.68
+ORD-00664,2020-01-19,West,Home Office,Office Supplies,Pen,Customer 047,5,3.37,0.1,15.17,3.51
+ORD-00665,2020-10-20,North,Corporate,Office Supplies,Stapler,Customer 002,5,8.95,0.02,43.85,11.63
+ORD-00666,2020-05-22,South,Home Office,Furniture,Bookcase,Customer 055,5,115.52,0.0,577.6,137.96
+ORD-00667,2020-10-29,West,Home Office,Furniture,Bookcase,Customer 052,3,127.97,0.2,307.13,98.02
+ORD-00668,2020-04-02,West,Consumer,Furniture,Chair,Customer 010,3,134.58,0.1,363.37,63.19
+ORD-00669,2020-05-01,West,Home Office,Office Supplies,Binder,Customer 014,6,10.07,0.05,57.4,10.67
+ORD-00670,2020-02-29,North,Corporate,Furniture,Table,Customer 020,8,228.61,0.15,1554.55,508.96
+ORD-00671,2020-12-15,West,Corporate,Furniture,Desk,Customer 034,7,214.31,0.1,1350.15,392.08
+ORD-00672,2020-06-10,Central,Home Office,Technology,Laptop,Customer 059,6,756.75,0.1,4086.45,906.6
+ORD-00673,2020-11-29,Central,Corporate,Furniture,Bookcase,Customer 052,2,127.67,0.15,217.04,60.8
+ORD-00674,2020-12-11,West,Home Office,Office Supplies,Stapler,Customer 050,4,9.06,0.2,28.99,5.3
+ORD-00675,2020-04-02,South,Consumer,Office Supplies,Paper,Customer 054,2,14.84,0.0,29.68,7.79
+ORD-00676,2020-12-16,East,Consumer,Office Supplies,Pen,Customer 017,4,3.33,0.15,11.32,4.19
+ORD-00677,2020-10-31,West,Consumer,Office Supplies,Paper,Customer 046,2,15.32,0.15,26.04,9.34
+ORD-00678,2020-12-02,West,Home Office,Office Supplies,Binder,Customer 058,2,12.85,0.05,24.41,7.91
+ORD-00679,2020-12-04,Central,Home Office,Furniture,Bookcase,Customer 050,7,149.69,0.2,838.26,133.31
+ORD-00680,2020-06-14,South,Consumer,Furniture,Chair,Customer 025,7,112.77,0.0,789.39,270.39
+ORD-00681,2020-05-15,North,Consumer,Furniture,Desk,Customer 040,7,229.9,0.1,1448.37,539.48
+ORD-00682,2020-10-03,West,Consumer,Office Supplies,Paper,Customer 059,8,19.4,0.0,155.2,63.56
+ORD-00683,2020-02-06,East,Corporate,Furniture,Chair,Customer 058,8,104.83,0.2,670.91,261.48
+ORD-00684,2020-01-20,West,Corporate,Technology,Keyboard,Customer 058,7,35.94,0.15,213.84,39.61
+ORD-00685,2020-09-08,East,Corporate,Office Supplies,Paper,Customer 035,4,14.78,0.2,47.3,6.84
+ORD-00686,2020-09-03,North,Home Office,Furniture,Bookcase,Customer 044,5,134.99,0.2,539.96,49.08
+ORD-00687,2020-11-27,North,Home Office,Furniture,Chair,Customer 054,8,131.25,0.05,997.5,217.62
+ORD-00688,2020-03-31,East,Corporate,Office Supplies,Binder,Customer 020,7,13.71,0.2,76.78,14.08
+ORD-00689,2020-09-06,North,Home Office,Furniture,Desk,Customer 009,1,231.27,0.2,185.02,16.85
+ORD-00690,2020-05-02,East,Consumer,Office Supplies,Pen,Customer 032,8,4.67,0.0,37.36,15.28
+ORD-00691,2020-01-29,South,Home Office,Technology,Printer,Customer 008,4,244.32,0.2,781.82,182.21
+ORD-00692,2020-12-13,Central,Home Office,Technology,Phone,Customer 015,2,399.97,0.02,783.94,211.92
+ORD-00693,2020-01-10,East,Home Office,Technology,Monitor,Customer 045,3,148.53,0.2,356.47,133.68
+ORD-00694,2020-06-06,Central,Consumer,Furniture,Cabinet,Customer 011,2,195.02,0.0,390.04,150.46
+ORD-00695,2020-10-31,West,Consumer,Technology,Monitor,Customer 028,6,200.19,0.2,960.91,179.19
+ORD-00696,2020-06-15,North,Home Office,Office Supplies,Stapler,Customer 009,6,10.09,0.02,59.33,11.14
+ORD-00697,2020-10-30,North,Consumer,Technology,Keyboard,Customer 010,7,30.82,0.05,204.95,50.52
+ORD-00698,2020-08-12,South,Home Office,Technology,Monitor,Customer 007,7,197.99,0.0,1385.93,216.36
+ORD-00699,2020-02-11,North,Consumer,Technology,Phone,Customer 057,5,465.52,0.1,2094.84,413.3
+ORD-00700,2020-04-15,North,Corporate,Office Supplies,Storage Box,Customer 027,4,28.94,0.15,98.4,18.7
+ORD-00701,2020-11-01,North,Corporate,Office Supplies,Paper,Customer 041,5,17.01,0.0,85.05,21.49
+ORD-00702,2020-04-08,North,Home Office,Technology,Phone,Customer 024,4,473.82,0.2,1516.22,291.42
+ORD-00703,2020-05-21,North,Consumer,Technology,Printer,Customer 032,3,193.05,0.0,579.15,233.86
+ORD-00704,2020-07-05,South,Corporate,Furniture,Bookcase,Customer 040,8,116.98,0.2,748.67,280.2
+ORD-00705,2020-10-02,North,Consumer,Furniture,Cabinet,Customer 008,2,199.89,0.2,319.82,82.05
+ORD-00706,2020-10-23,South,Consumer,Office Supplies,Pen,Customer 015,2,3.75,0.0,7.5,2.62
+ORD-00707,2020-07-30,Central,Corporate,Technology,Laptop,Customer 031,8,545.72,0.1,3929.18,1420.47
+ORD-00708,2020-11-08,East,Corporate,Furniture,Desk,Customer 030,4,272.36,0.05,1034.97,364.14
+ORD-00709,2020-03-06,North,Home Office,Technology,Keyboard,Customer 009,2,39.43,0.1,70.97,19.84
+ORD-00710,2020-06-24,North,Corporate,Office Supplies,Binder,Customer 051,3,12.34,0.15,31.47,4.44
+ORD-00711,2020-02-14,South,Home Office,Furniture,Desk,Customer 038,8,291.54,0.05,2215.7,904.34
+ORD-00712,2020-08-07,West,Consumer,Technology,Keyboard,Customer 028,4,39.94,0.15,135.8,15.43
+ORD-00713,2020-10-20,Central,Corporate,Technology,Laptop,Customer 031,1,632.61,0.1,569.35,148.73
+ORD-00714,2020-12-22,Central,Corporate,Furniture,Desk,Customer 006,1,278.08,0.1,250.27,30.04
+ORD-00715,2020-03-08,South,Consumer,Office Supplies,Paper,Customer 002,8,19.1,0.02,149.74,30.85
+ORD-00716,2020-10-19,West,Consumer,Furniture,Table,Customer 050,3,238.29,0.1,643.38,224.87
+ORD-00717,2020-07-08,West,Home Office,Office Supplies,Paper,Customer 056,2,17.25,0.2,27.6,8.01
+ORD-00718,2020-01-17,South,Corporate,Office Supplies,Stapler,Customer 035,4,9.93,0.0,39.72,9.29
+ORD-00719,2020-06-20,West,Consumer,Office Supplies,Pen,Customer 057,1,3.44,0.05,3.27,0.89
+ORD-00720,2020-01-21,South,Consumer,Office Supplies,Stapler,Customer 046,2,9.2,0.02,18.03,6.77
+ORD-00721,2020-06-20,South,Consumer,Office Supplies,Storage Box,Customer 048,4,27.28,0.02,106.94,34.31
+ORD-00722,2020-05-16,East,Corporate,Furniture,Chair,Customer 005,6,113.31,0.1,611.87,155.76
+ORD-00723,2020-03-03,East,Home Office,Office Supplies,Stapler,Customer 058,5,8.84,0.05,41.99,7.24
+ORD-00724,2020-12-20,West,Consumer,Technology,Printer,Customer 006,2,211.34,0.02,414.23,136.9
+ORD-00725,2020-02-09,North,Corporate,Technology,Monitor,Customer 032,3,204.3,0.15,520.97,58.28
+ORD-00726,2020-01-12,South,Home Office,Office Supplies,Binder,Customer 031,6,11.65,0.2,55.92,10.99
+ORD-00727,2020-05-29,North,Consumer,Technology,Phone,Customer 042,6,464.74,0.05,2649.02,571.58
+ORD-00728,2020-06-16,East,Home Office,Office Supplies,Stapler,Customer 054,8,8.86,0.15,60.25,21.56
+ORD-00729,2020-06-05,North,Corporate,Technology,Printer,Customer 024,5,241.36,0.0,1206.8,453.15
+ORD-00730,2020-05-25,East,Consumer,Office Supplies,Binder,Customer 046,5,10.63,0.02,52.09,8.61
+ORD-00731,2020-12-20,Central,Consumer,Technology,Monitor,Customer 008,1,212.0,0.15,180.2,64.79
+ORD-00732,2020-05-13,South,Consumer,Office Supplies,Paper,Customer 043,6,21.1,0.02,124.07,37.86
+ORD-00733,2020-10-03,Central,Home Office,Furniture,Chair,Customer 059,1,115.88,0.1,104.29,18.19
+ORD-00734,2020-08-22,Central,Consumer,Technology,Phone,Customer 033,6,505.44,0.05,2881.01,778.81
+ORD-00735,2020-05-28,Central,Home Office,Office Supplies,Binder,Customer 052,8,11.3,0.0,90.4,18.13
+ORD-00736,2020-01-21,North,Home Office,Technology,Keyboard,Customer 002,7,36.48,0.02,250.25,70.87
+ORD-00737,2020-02-17,South,Home Office,Office Supplies,Binder,Customer 038,4,13.22,0.05,50.24,17.77
+ORD-00738,2020-02-12,East,Corporate,Office Supplies,Paper,Customer 033,7,16.02,0.05,106.53,24.67
+ORD-00739,2020-09-18,Central,Home Office,Furniture,Table,Customer 010,7,200.14,0.05,1330.93,544.14
+ORD-00740,2020-06-25,South,Corporate,Office Supplies,Paper,Customer 014,8,19.57,0.1,140.9,23.09
+ORD-00741,2020-05-27,North,Home Office,Furniture,Table,Customer 009,2,183.06,0.05,347.81,93.95
+ORD-00742,2020-09-25,Central,Consumer,Office Supplies,Storage Box,Customer 006,1,24.19,0.05,22.98,6.62
+ORD-00743,2020-10-11,East,Home Office,Technology,Monitor,Customer 012,7,166.36,0.1,1048.07,411.19
+ORD-00744,2020-06-03,Central,Corporate,Furniture,Cabinet,Customer 048,8,157.64,0.0,1261.12,471.4
+ORD-00745,2020-06-02,Central,Home Office,Furniture,Chair,Customer 042,5,116.42,0.1,523.89,69.66
+ORD-00746,2020-11-26,South,Consumer,Furniture,Table,Customer 005,6,216.13,0.15,1102.26,293.95
+ORD-00747,2020-05-12,West,Corporate,Office Supplies,Paper,Customer 024,1,20.24,0.02,19.84,4.81
+ORD-00748,2020-03-15,South,Home Office,Technology,Keyboard,Customer 011,1,32.14,0.1,28.93,6.19
+ORD-00749,2020-07-01,North,Corporate,Office Supplies,Paper,Customer 033,4,19.73,0.02,77.34,14.51
+ORD-00750,2020-11-02,West,Home Office,Furniture,Bookcase,Customer 053,5,128.48,0.2,513.92,94.3
+ORD-00751,2020-02-19,East,Corporate,Technology,Laptop,Customer 009,5,620.29,0.1,2791.3,785.48
+ORD-00752,2020-03-24,North,Consumer,Office Supplies,Binder,Customer 054,4,13.27,0.15,45.12,9.63
+ORD-00753,2020-09-26,Central,Home Office,Office Supplies,Paper,Customer 027,8,20.7,0.0,165.6,28.87
+ORD-00754,2020-01-09,East,Corporate,Office Supplies,Pen,Customer 009,8,4.56,0.15,31.01,7.46
+ORD-00755,2020-06-24,North,Corporate,Technology,Laptop,Customer 015,3,733.49,0.02,2156.46,454.12
+ORD-00756,2020-06-06,North,Consumer,Technology,Printer,Customer 045,2,186.56,0.1,335.81,59.71
+ORD-00757,2020-01-22,North,Consumer,Office Supplies,Stapler,Customer 038,1,8.9,0.05,8.46,3.38
+ORD-00758,2020-06-03,West,Consumer,Technology,Phone,Customer 014,4,425.53,0.05,1617.01,652.82
+ORD-00759,2020-03-15,Central,Corporate,Office Supplies,Pen,Customer 023,3,4.51,0.2,10.82,2.23
+ORD-00760,2020-09-15,East,Consumer,Office Supplies,Paper,Customer 034,4,19.4,0.05,73.72,26.61
+ORD-00761,2020-10-02,North,Home Office,Technology,Monitor,Customer 059,8,171.35,0.15,1165.18,398.45
+ORD-00762,2020-12-10,Central,Consumer,Furniture,Table,Customer 028,4,211.08,0.1,759.89,282.03
+ORD-00763,2020-06-09,North,Consumer,Office Supplies,Binder,Customer 032,6,12.88,0.15,65.69,11.88
+ORD-00764,2020-02-12,South,Consumer,Furniture,Bookcase,Customer 030,5,149.43,0.1,672.44,226.77
+ORD-00765,2020-07-27,South,Corporate,Technology,Laptop,Customer 058,8,752.75,0.05,5720.9,2052.15
+ORD-00766,2020-12-11,East,Consumer,Furniture,Table,Customer 034,2,181.21,0.1,326.18,92.9
+ORD-00767,2020-10-29,Central,Home Office,Technology,Laptop,Customer 024,4,612.24,0.15,2081.62,300.36
+ORD-00768,2020-07-25,North,Corporate,Office Supplies,Storage Box,Customer 018,5,27.31,0.2,109.24,11.69
+ORD-00769,2020-07-01,East,Home Office,Furniture,Table,Customer 033,5,183.34,0.1,825.03,307.4
+ORD-00770,2020-05-08,East,Consumer,Office Supplies,Binder,Customer 002,2,13.03,0.0,26.06,7.05
+ORD-00771,2020-01-14,Central,Corporate,Office Supplies,Pen,Customer 010,5,4.18,0.0,20.9,4.01
+ORD-00772,2020-12-04,West,Corporate,Furniture,Desk,Customer 019,8,259.09,0.05,1969.08,491.81
+ORD-00773,2020-10-03,East,Consumer,Furniture,Chair,Customer 025,8,111.99,0.1,806.33,219.51
+ORD-00774,2020-01-19,North,Home Office,Office Supplies,Pen,Customer 057,3,3.99,0.02,11.73,3.79
+ORD-00775,2020-07-18,East,Consumer,Office Supplies,Storage Box,Customer 043,8,24.78,0.02,194.28,51.48
+ORD-00776,2020-07-19,South,Home Office,Furniture,Cabinet,Customer 044,6,191.79,0.05,1093.2,345.84
+ORD-00777,2020-01-15,East,Consumer,Furniture,Bookcase,Customer 052,1,153.37,0.2,122.7,35.29
+ORD-00778,2020-02-19,East,Corporate,Furniture,Bookcase,Customer 004,4,127.28,0.2,407.3,120.71
+ORD-00779,2020-02-13,Central,Consumer,Furniture,Chair,Customer 022,3,99.25,0.05,282.86,113.51
+ORD-00780,2020-12-02,Central,Home Office,Office Supplies,Storage Box,Customer 018,1,26.76,0.15,22.75,8.89
+ORD-00781,2020-06-11,South,Corporate,Furniture,Cabinet,Customer 007,8,149.8,0.2,958.72,314.68
+ORD-00782,2020-09-11,East,Home Office,Furniture,Desk,Customer 040,5,247.21,0.1,1112.44,383.2
+ORD-00783,2020-11-21,Central,Consumer,Office Supplies,Binder,Customer 019,5,10.05,0.15,42.71,11.83
+ORD-00784,2020-04-25,West,Consumer,Office Supplies,Stapler,Customer 007,6,8.27,0.15,42.18,6.63
+ORD-00785,2020-08-31,East,Corporate,Technology,Keyboard,Customer 033,5,34.15,0.15,145.14,44.05
+ORD-00786,2020-07-31,South,Home Office,Office Supplies,Storage Box,Customer 043,3,28.43,0.2,68.23,12.21
+ORD-00787,2020-04-05,East,Consumer,Office Supplies,Storage Box,Customer 018,7,28.91,0.2,161.9,32.7
+ORD-00788,2020-09-24,North,Corporate,Technology,Monitor,Customer 010,5,202.3,0.1,910.35,281.67
+ORD-00789,2020-02-02,West,Corporate,Furniture,Bookcase,Customer 042,3,127.72,0.15,325.69,106.39
+ORD-00790,2020-05-02,North,Consumer,Technology,Monitor,Customer 052,5,177.68,0.15,755.14,75.6
+ORD-00791,2020-08-04,West,Consumer,Technology,Monitor,Customer 018,3,149.49,0.05,426.05,91.56
+ORD-00792,2020-03-31,West,Consumer,Office Supplies,Storage Box,Customer 051,1,21.0,0.0,21.0,6.84
+ORD-00793,2020-06-01,Central,Corporate,Furniture,Chair,Customer 026,3,108.6,0.15,276.93,49.06
+ORD-00794,2020-03-02,East,Home Office,Office Supplies,Pen,Customer 032,2,3.62,0.0,7.24,1.36
+ORD-00795,2020-06-09,South,Home Office,Office Supplies,Storage Box,Customer 052,4,28.92,0.02,113.37,42.37
+ORD-00796,2020-03-30,North,Corporate,Furniture,Table,Customer 017,1,209.27,0.05,198.81,40.28
+ORD-00797,2020-02-27,South,Corporate,Furniture,Desk,Customer 018,3,247.18,0.2,593.23,165.91
+ORD-00798,2020-06-06,North,Home Office,Technology,Laptop,Customer 045,4,592.2,0.1,2131.92,665.63
+ORD-00799,2020-12-24,South,Home Office,Technology,Phone,Customer 056,4,541.8,0.1,1950.48,785.34
+ORD-00800,2020-07-20,Central,Corporate,Furniture,Chair,Customer 060,4,111.25,0.02,436.1,62.03
+ORD-00801,2020-11-19,South,Home Office,Furniture,Chair,Customer 018,2,133.96,0.1,241.13,63.58
+ORD-00802,2020-07-30,Central,Corporate,Office Supplies,Storage Box,Customer 057,2,27.92,0.2,44.67,13.92
+ORD-00803,2020-02-03,South,Home Office,Office Supplies,Stapler,Customer 048,6,8.85,0.0,53.1,10.16
+ORD-00804,2020-11-24,West,Home Office,Furniture,Desk,Customer 001,7,231.93,0.05,1542.33,491.05
+ORD-00805,2020-02-12,North,Consumer,Office Supplies,Binder,Customer 055,7,13.26,0.05,88.18,24.43
+ORD-00806,2020-03-09,South,Home Office,Office Supplies,Pen,Customer 052,5,3.57,0.1,16.06,4.73
+ORD-00807,2020-07-20,Central,Home Office,Technology,Laptop,Customer 002,4,745.2,0.1,2682.72,926.93
+ORD-00808,2020-12-25,Central,Consumer,Furniture,Cabinet,Customer 028,5,152.9,0.05,726.27,262.52
+ORD-00809,2020-10-17,North,Home Office,Office Supplies,Storage Box,Customer 050,8,27.95,0.1,201.24,74.35
+ORD-00810,2020-12-31,North,Corporate,Furniture,Table,Customer 025,3,204.81,0.02,602.14,142.69
+ORD-00811,2020-05-24,West,Consumer,Furniture,Desk,Customer 027,3,215.89,0.05,615.29,210.34
+ORD-00812,2020-08-18,Central,Corporate,Office Supplies,Storage Box,Customer 006,1,24.72,0.05,23.48,2.82
+ORD-00813,2020-07-22,West,Home Office,Furniture,Table,Customer 048,5,177.72,0.15,755.31,286.92
+ORD-00814,2020-06-19,Central,Corporate,Furniture,Cabinet,Customer 043,1,143.84,0.15,122.26,25.87
+ORD-00815,2020-06-03,Central,Home Office,Furniture,Desk,Customer 058,1,267.53,0.05,254.15,91.89
+ORD-00816,2020-09-09,Central,Corporate,Technology,Laptop,Customer 021,7,566.18,0.0,3963.26,1292.1
+ORD-00817,2020-03-06,East,Corporate,Office Supplies,Pen,Customer 060,7,3.69,0.05,24.54,5.61
+ORD-00818,2020-05-15,East,Corporate,Technology,Keyboard,Customer 048,8,38.32,0.02,300.43,75.2
+ORD-00819,2020-12-02,West,Corporate,Technology,Monitor,Customer 010,1,162.49,0.0,162.49,45.32
+ORD-00820,2020-03-24,West,Corporate,Technology,Printer,Customer 003,8,208.64,0.2,1335.3,296.09
+ORD-00821,2020-08-22,East,Home Office,Technology,Laptop,Customer 023,2,580.67,0.05,1103.27,395.31
+ORD-00822,2020-03-27,West,Corporate,Office Supplies,Stapler,Customer 014,1,9.08,0.15,7.72,2.65
+ORD-00823,2020-02-09,South,Corporate,Office Supplies,Paper,Customer 057,6,14.93,0.2,71.66,6.85
+ORD-00824,2020-03-03,South,Home Office,Technology,Keyboard,Customer 010,1,29.72,0.2,23.78,4.57
+ORD-00825,2020-08-20,West,Corporate,Office Supplies,Paper,Customer 022,1,19.01,0.1,17.11,5.26
+ORD-00826,2020-10-18,North,Consumer,Office Supplies,Pen,Customer 021,1,4.35,0.15,3.7,0.41
+ORD-00827,2020-07-14,North,Corporate,Technology,Monitor,Customer 050,7,153.38,0.02,1052.19,387.33
+ORD-00828,2020-07-25,South,Home Office,Technology,Laptop,Customer 020,8,720.46,0.2,4610.94,682.85
+ORD-00829,2020-06-07,Central,Home Office,Technology,Keyboard,Customer 043,2,39.18,0.15,66.61,22.48
+ORD-00830,2020-08-16,Central,Corporate,Furniture,Cabinet,Customer 039,7,149.18,0.1,939.83,151.97
+ORD-00831,2020-11-10,North,Home Office,Furniture,Chair,Customer 003,6,140.45,0.2,674.16,217.57
+ORD-00832,2020-12-17,West,Corporate,Office Supplies,Stapler,Customer 006,5,8.9,0.0,44.5,6.58
+ORD-00833,2020-09-01,South,Consumer,Office Supplies,Pen,Customer 054,4,4.03,0.05,15.31,3.7
+ORD-00834,2020-10-09,North,Consumer,Office Supplies,Paper,Customer 033,7,17.44,0.1,109.87,22.71
+ORD-00835,2020-10-18,West,Corporate,Furniture,Cabinet,Customer 006,1,150.68,0.2,120.54,30.27
+ORD-00836,2020-04-03,Central,Consumer,Technology,Printer,Customer 057,5,205.26,0.2,821.04,208.13
+ORD-00837,2020-12-09,East,Corporate,Furniture,Desk,Customer 014,3,220.52,0.15,562.33,179.78
+ORD-00838,2020-12-10,North,Home Office,Technology,Laptop,Customer 026,2,536.11,0.2,857.78,211.76
+ORD-00839,2020-12-20,South,Home Office,Office Supplies,Stapler,Customer 047,8,8.36,0.15,56.85,16.45
+ORD-00840,2020-12-10,Central,Home Office,Furniture,Bookcase,Customer 006,3,121.61,0.02,357.53,137.09
+ORD-00841,2020-01-09,West,Consumer,Technology,Monitor,Customer 031,3,189.7,0.1,512.19,78.04
+ORD-00842,2020-10-02,North,Corporate,Furniture,Desk,Customer 031,7,215.24,0.02,1476.55,215.98
+ORD-00843,2020-12-25,East,Corporate,Furniture,Chair,Customer 056,8,123.68,0.02,969.65,318.58
+ORD-00844,2020-07-19,North,Consumer,Technology,Printer,Customer 027,8,238.78,0.15,1623.7,289.31
+ORD-00845,2020-05-28,North,Corporate,Furniture,Cabinet,Customer 038,8,158.11,0.0,1264.88,330.78
+ORD-00846,2020-08-04,East,Home Office,Technology,Keyboard,Customer 058,7,39.9,0.0,279.3,75.85
+ORD-00847,2020-11-26,South,Home Office,Furniture,Chair,Customer 011,5,129.77,0.1,583.97,176.27
+ORD-00848,2020-04-28,East,Home Office,Office Supplies,Pen,Customer 059,8,3.47,0.05,26.37,5.16
+ORD-00849,2020-07-18,Central,Home Office,Office Supplies,Pen,Customer 051,8,4.43,0.02,34.73,8.0
+ORD-00850,2020-05-24,West,Consumer,Office Supplies,Storage Box,Customer 009,3,22.3,0.15,56.87,14.21
+ORD-00851,2020-07-31,Central,Corporate,Furniture,Desk,Customer 014,1,306.73,0.05,291.39,43.19
+ORD-00852,2020-07-01,West,Consumer,Office Supplies,Paper,Customer 052,2,16.95,0.0,33.9,7.96
+ORD-00853,2020-03-02,East,Corporate,Furniture,Bookcase,Customer 051,6,153.58,0.15,783.26,248.49
+ORD-00854,2020-03-18,Central,Home Office,Office Supplies,Paper,Customer 046,1,20.76,0.1,18.68,3.09
+ORD-00855,2020-02-26,Central,Home Office,Office Supplies,Paper,Customer 053,1,18.05,0.02,17.69,4.03
+ORD-00856,2020-04-15,Central,Consumer,Office Supplies,Pen,Customer 046,8,4.38,0.1,31.54,5.84
+ORD-00857,2020-02-20,North,Corporate,Furniture,Desk,Customer 008,4,254.3,0.1,915.48,159.51
+ORD-00858,2020-01-04,South,Corporate,Furniture,Bookcase,Customer 033,3,119.1,0.05,339.43,67.19
+ORD-00859,2020-07-31,South,Home Office,Technology,Monitor,Customer 049,7,198.61,0.02,1362.46,240.43
+ORD-00860,2020-07-30,Central,Corporate,Office Supplies,Pen,Customer 002,8,3.49,0.0,27.92,5.72
+ORD-00861,2020-09-21,Central,Consumer,Furniture,Bookcase,Customer 026,3,136.68,0.1,369.04,65.41
+ORD-00862,2020-12-04,Central,Consumer,Office Supplies,Paper,Customer 041,5,17.48,0.2,69.92,12.57
+ORD-00863,2020-06-04,West,Corporate,Furniture,Chair,Customer 053,5,137.29,0.15,583.48,70.81
+ORD-00864,2020-12-24,South,Home Office,Technology,Phone,Customer 040,8,514.12,0.2,3290.37,883.95
+ORD-00865,2020-04-11,Central,Consumer,Technology,Phone,Customer 022,7,518.9,0.2,2905.84,366.24
+ORD-00866,2020-09-23,Central,Corporate,Technology,Laptop,Customer 033,5,654.99,0.2,2619.96,896.0
+ORD-00867,2020-01-15,Central,Home Office,Office Supplies,Pen,Customer 016,5,4.33,0.15,18.4,6.7
+ORD-00868,2020-01-31,Central,Corporate,Office Supplies,Stapler,Customer 023,2,7.53,0.2,12.05,1.3
+ORD-00869,2020-08-17,South,Home Office,Technology,Printer,Customer 022,4,244.19,0.15,830.25,189.15
+ORD-00870,2020-11-17,West,Home Office,Technology,Keyboard,Customer 020,5,37.1,0.2,148.4,32.38
+ORD-00871,2020-03-12,West,Home Office,Office Supplies,Binder,Customer 007,6,12.07,0.02,70.97,12.08
+ORD-00872,2020-07-03,East,Consumer,Office Supplies,Storage Box,Customer 054,7,21.24,0.0,148.68,43.49
+ORD-00873,2020-03-07,East,Corporate,Technology,Keyboard,Customer 044,7,36.11,0.15,214.85,35.2
+ORD-00874,2020-05-15,East,Home Office,Furniture,Table,Customer 045,8,227.52,0.1,1638.14,258.59
+ORD-00875,2020-03-14,East,Corporate,Office Supplies,Storage Box,Customer 009,2,26.75,0.1,48.15,12.66
+ORD-00876,2020-03-21,Central,Corporate,Technology,Phone,Customer 055,7,412.67,0.05,2744.26,661.29
+ORD-00877,2020-01-21,East,Consumer,Furniture,Bookcase,Customer 024,5,129.62,0.0,648.1,118.37
+ORD-00878,2020-03-13,West,Corporate,Technology,Keyboard,Customer 057,5,31.42,0.2,125.68,30.59
+ORD-00879,2020-03-03,East,Consumer,Technology,Printer,Customer 031,5,225.21,0.05,1069.75,190.52
+ORD-00880,2020-08-31,Central,Home Office,Technology,Monitor,Customer 033,8,196.96,0.2,1260.54,321.79
+ORD-00881,2020-06-15,North,Home Office,Office Supplies,Stapler,Customer 027,7,8.13,0.1,51.22,15.54
+ORD-00882,2020-01-24,Central,Corporate,Office Supplies,Pen,Customer 042,2,4.53,0.2,7.25,2.77
+ORD-00883,2020-11-18,West,Home Office,Furniture,Cabinet,Customer 042,2,184.07,0.0,368.14,133.37
+ORD-00884,2020-11-12,East,Consumer,Office Supplies,Stapler,Customer 013,8,9.01,0.0,72.08,27.67
+ORD-00885,2020-09-29,North,Consumer,Furniture,Desk,Customer 016,8,221.12,0.15,1503.62,323.95
+ORD-00886,2020-07-24,East,Corporate,Technology,Keyboard,Customer 028,3,33.93,0.15,86.52,26.15
+ORD-00887,2020-05-11,North,Consumer,Office Supplies,Binder,Customer 019,3,10.63,0.0,31.89,11.92
+ORD-00888,2020-07-27,West,Consumer,Office Supplies,Pen,Customer 012,1,4.31,0.05,4.09,1.21
+ORD-00889,2020-06-12,North,Corporate,Furniture,Table,Customer 053,2,176.12,0.02,345.2,66.06
+ORD-00890,2020-10-27,South,Home Office,Office Supplies,Storage Box,Customer 008,5,21.05,0.1,94.73,22.65
+ORD-00891,2020-02-03,East,Corporate,Office Supplies,Binder,Customer 059,1,11.0,0.15,9.35,1.82
+ORD-00892,2020-05-06,West,Home Office,Technology,Keyboard,Customer 037,7,34.32,0.2,192.19,46.1
+ORD-00893,2020-03-13,South,Consumer,Technology,Phone,Customer 028,8,400.82,0.1,2885.9,336.69
+ORD-00894,2020-11-13,South,Consumer,Technology,Laptop,Customer 060,8,596.95,0.05,4536.82,728.86
+ORD-00895,2020-07-13,Central,Home Office,Technology,Phone,Customer 054,5,401.46,0.2,1605.84,368.98
+ORD-00896,2020-02-05,South,Corporate,Office Supplies,Paper,Customer 054,3,19.46,0.05,55.46,8.26
+ORD-00897,2020-04-17,West,Corporate,Office Supplies,Pen,Customer 041,5,4.69,0.2,18.76,4.77
+ORD-00898,2020-05-05,West,Corporate,Furniture,Desk,Customer 030,6,214.69,0.2,1030.51,360.56
+ORD-00899,2020-01-02,West,Consumer,Technology,Monitor,Customer 027,8,197.01,0.15,1339.67,499.91
+ORD-00900,2020-11-28,West,Home Office,Technology,Printer,Customer 044,2,208.36,0.1,375.05,58.79
+ORD-00901,2020-07-02,South,Home Office,Technology,Laptop,Customer 030,6,752.08,0.1,4061.23,1633.39
+ORD-00902,2020-01-11,West,Home Office,Office Supplies,Pen,Customer 013,2,4.46,0.2,7.14,2.14
+ORD-00903,2020-04-23,South,Corporate,Furniture,Chair,Customer 018,8,137.47,0.2,879.81,183.17
+ORD-00904,2020-01-04,North,Home Office,Furniture,Chair,Customer 056,5,122.99,0.1,553.45,195.84
+ORD-00905,2020-04-09,West,Home Office,Office Supplies,Stapler,Customer 037,3,7.59,0.02,22.31,4.31
+ORD-00906,2020-03-06,South,Home Office,Technology,Phone,Customer 047,5,426.75,0.2,1707.0,653.89
+ORD-00907,2020-12-20,West,Home Office,Furniture,Cabinet,Customer 057,8,143.62,0.1,1034.06,219.96
+ORD-00908,2020-11-28,North,Corporate,Furniture,Table,Customer 018,2,223.62,0.1,402.52,103.18
+ORD-00909,2020-09-21,West,Home Office,Technology,Laptop,Customer 018,7,657.58,0.05,4372.91,1797.06
+ORD-00910,2020-04-09,South,Home Office,Technology,Monitor,Customer 045,7,209.66,0.02,1438.27,514.81
+ORD-00911,2020-06-17,South,Home Office,Office Supplies,Paper,Customer 002,8,17.56,0.0,140.48,34.03
+ORD-00912,2020-11-16,Central,Corporate,Technology,Laptop,Customer 031,4,757.36,0.0,3029.44,525.64
+ORD-00913,2020-09-23,West,Consumer,Office Supplies,Stapler,Customer 029,2,9.41,0.15,16.0,5.76
+ORD-00914,2020-02-01,Central,Corporate,Furniture,Chair,Customer 051,3,101.08,0.1,272.92,106.05
+ORD-00915,2020-11-08,West,Consumer,Technology,Laptop,Customer 036,1,602.01,0.1,541.81,154.14
+ORD-00916,2020-11-12,West,Consumer,Office Supplies,Stapler,Customer 001,8,8.62,0.1,62.06,8.75
+ORD-00917,2020-11-13,North,Home Office,Office Supplies,Paper,Customer 030,6,18.57,0.0,111.42,43.36
+ORD-00918,2020-10-31,West,Home Office,Technology,Phone,Customer 009,5,455.01,0.1,2047.55,384.15
+ORD-00919,2020-08-15,North,Consumer,Technology,Laptop,Customer 009,5,669.78,0.15,2846.56,311.92
+ORD-00920,2020-07-02,South,Home Office,Technology,Monitor,Customer 031,5,186.7,0.05,886.82,267.69
+ORD-00921,2020-01-05,East,Home Office,Office Supplies,Binder,Customer 004,4,12.03,0.15,40.9,5.72
+ORD-00922,2020-08-04,South,Consumer,Office Supplies,Binder,Customer 051,2,11.32,0.2,18.11,4.48
+ORD-00923,2020-12-20,Central,Home Office,Office Supplies,Pen,Customer 055,6,4.17,0.1,22.52,6.9
+ORD-00924,2020-02-23,East,Consumer,Furniture,Desk,Customer 059,1,272.99,0.2,218.39,70.09
+ORD-00925,2020-11-15,North,Corporate,Office Supplies,Pen,Customer 052,7,3.58,0.02,24.56,4.15
+ORD-00926,2020-01-04,South,Consumer,Furniture,Chair,Customer 036,2,104.55,0.1,188.19,65.24
+ORD-00927,2020-10-26,Central,Corporate,Technology,Laptop,Customer 013,4,599.48,0.02,2349.96,355.75
+ORD-00928,2020-03-30,South,Home Office,Technology,Monitor,Customer 013,1,159.01,0.05,151.06,21.04
+ORD-00929,2020-01-11,Central,Consumer,Furniture,Chair,Customer 022,4,111.58,0.02,437.39,133.89
+ORD-00930,2020-07-09,West,Home Office,Office Supplies,Storage Box,Customer 057,2,21.57,0.02,42.28,7.55
+ORD-00931,2020-04-08,East,Home Office,Furniture,Bookcase,Customer 039,7,164.04,0.02,1125.31,158.33
+ORD-00932,2020-11-11,East,Home Office,Furniture,Desk,Customer 021,4,218.19,0.05,829.12,124.9
+ORD-00933,2020-09-17,Central,Corporate,Technology,Laptop,Customer 051,8,718.09,0.15,4883.01,1845.96
+ORD-00934,2020-09-17,South,Home Office,Office Supplies,Pen,Customer 032,8,3.54,0.2,22.66,6.3
+ORD-00935,2020-12-21,East,Corporate,Furniture,Bookcase,Customer 038,7,146.96,0.15,874.41,177.14
+ORD-00936,2020-04-16,North,Consumer,Furniture,Desk,Customer 026,4,241.84,0.1,870.62,203.37
+ORD-00937,2020-07-10,South,Consumer,Technology,Laptop,Customer 019,8,654.4,0.02,5130.5,1240.61
+ORD-00938,2020-08-26,East,Corporate,Furniture,Table,Customer 030,7,203.12,0.1,1279.66,396.56
+ORD-00939,2020-07-14,North,Corporate,Technology,Keyboard,Customer 042,2,33.22,0.0,66.44,22.03
+ORD-00940,2020-09-13,East,Home Office,Technology,Keyboard,Customer 060,4,29.94,0.0,119.76,37.36
+ORD-00941,2020-10-06,North,Consumer,Office Supplies,Pen,Customer 017,5,4.35,0.2,17.4,2.37
+ORD-00942,2020-04-07,West,Consumer,Office Supplies,Stapler,Customer 059,5,7.41,0.05,35.2,11.54
+ORD-00943,2020-06-26,West,Corporate,Furniture,Cabinet,Customer 049,1,173.24,0.15,147.25,14.83
+ORD-00944,2020-03-17,Central,Consumer,Technology,Monitor,Customer 031,4,181.03,0.15,615.5,104.77
+ORD-00945,2020-08-24,South,Consumer,Furniture,Desk,Customer 028,7,232.82,0.1,1466.77,218.72
+ORD-00946,2020-01-16,South,Home Office,Technology,Keyboard,Customer 048,1,35.0,0.2,28.0,3.91
+ORD-00947,2020-06-22,South,Corporate,Office Supplies,Storage Box,Customer 049,5,23.43,0.0,117.15,29.26
+ORD-00948,2020-01-17,Central,Consumer,Furniture,Cabinet,Customer 041,7,205.25,0.02,1408.01,186.41
+ORD-00949,2020-02-02,East,Consumer,Furniture,Chair,Customer 022,8,126.0,0.05,957.6,368.22
+ORD-00950,2020-02-23,West,Consumer,Technology,Phone,Customer 032,1,425.86,0.0,425.86,62.43
+ORD-00951,2020-07-16,South,Consumer,Furniture,Cabinet,Customer 005,8,147.12,0.15,1000.42,394.35
+ORD-00952,2020-06-16,Central,Corporate,Furniture,Desk,Customer 008,3,263.41,0.1,711.21,129.48
+ORD-00953,2020-07-18,Central,Consumer,Technology,Monitor,Customer 020,7,200.6,0.2,1123.36,278.11
+ORD-00954,2020-11-05,East,Corporate,Office Supplies,Binder,Customer 033,8,11.03,0.0,88.24,10.82
+ORD-00955,2020-08-16,North,Corporate,Office Supplies,Binder,Customer 034,6,13.77,0.1,74.36,19.85
+ORD-00956,2020-10-21,North,Consumer,Furniture,Table,Customer 023,5,201.77,0.02,988.67,289.17
+ORD-00957,2020-04-01,Central,Home Office,Furniture,Table,Customer 025,3,225.01,0.0,675.03,203.81
+ORD-00958,2020-01-23,South,Consumer,Furniture,Cabinet,Customer 019,2,187.48,0.2,299.97,35.8
+ORD-00959,2020-09-09,South,Home Office,Technology,Keyboard,Customer 005,2,35.06,0.05,66.61,19.28
+ORD-00960,2020-03-25,South,Home Office,Technology,Printer,Customer 002,2,231.0,0.2,369.6,61.01
+ORD-00961,2020-07-14,South,Corporate,Technology,Printer,Customer 003,1,200.25,0.2,160.2,18.4
+ORD-00962,2020-06-16,West,Corporate,Furniture,Table,Customer 005,2,213.66,0.02,418.77,84.98
+ORD-00963,2020-08-12,North,Corporate,Technology,Monitor,Customer 054,1,186.93,0.02,183.19,60.22
+ORD-00964,2020-09-30,West,Consumer,Technology,Laptop,Customer 044,5,568.92,0.05,2702.37,970.47
+ORD-00965,2020-12-31,North,Home Office,Office Supplies,Binder,Customer 029,1,13.45,0.15,11.43,2.35
+ORD-00966,2020-12-03,Central,Corporate,Office Supplies,Pen,Customer 029,1,4.14,0.0,4.14,0.78
+ORD-00967,2020-04-13,Central,Corporate,Technology,Monitor,Customer 006,1,174.93,0.0,174.93,55.78
+ORD-00968,2020-04-08,West,Consumer,Technology,Laptop,Customer 052,3,702.42,0.0,2107.26,622.27
+ORD-00969,2020-02-25,West,Corporate,Office Supplies,Binder,Customer 040,4,13.88,0.1,49.97,6.16
+ORD-00970,2020-03-02,South,Consumer,Furniture,Bookcase,Customer 012,1,135.07,0.05,128.32,52.47
+ORD-00971,2020-04-18,East,Consumer,Office Supplies,Pen,Customer 042,6,3.34,0.02,19.64,5.77
+ORD-00972,2020-11-02,East,Consumer,Office Supplies,Stapler,Customer 051,3,8.2,0.0,24.6,5.9
+ORD-00973,2020-11-19,West,Home Office,Office Supplies,Binder,Customer 022,3,12.58,0.2,30.19,8.89
+ORD-00974,2020-12-07,East,Corporate,Technology,Phone,Customer 059,8,459.67,0.2,2941.89,492.64
+ORD-00975,2020-09-14,East,Consumer,Technology,Laptop,Customer 040,2,605.27,0.2,968.43,253.2
+ORD-00976,2020-05-04,West,Consumer,Technology,Keyboard,Customer 032,5,31.25,0.1,140.62,48.33
+ORD-00977,2020-01-20,South,Home Office,Office Supplies,Storage Box,Customer 048,6,21.71,0.05,123.75,27.15
+ORD-00978,2020-01-21,East,Corporate,Office Supplies,Pen,Customer 049,1,3.61,0.2,2.89,0.84
+ORD-00979,2020-05-04,North,Consumer,Office Supplies,Binder,Customer 052,4,12.47,0.1,44.89,11.16
+ORD-00980,2020-04-03,East,Consumer,Technology,Printer,Customer 005,4,184.53,0.02,723.36,98.03
+ORD-00981,2020-03-05,North,Home Office,Office Supplies,Binder,Customer 016,2,11.68,0.1,21.02,6.55
+ORD-00982,2020-04-11,South,Consumer,Office Supplies,Binder,Customer 020,5,12.33,0.2,49.32,16.25
+ORD-00983,2020-09-03,North,Corporate,Furniture,Table,Customer 011,8,205.57,0.15,1397.88,300.1
+ORD-00984,2020-08-09,West,Corporate,Technology,Printer,Customer 028,2,240.5,0.05,456.95,106.9
+ORD-00985,2020-03-19,East,Consumer,Furniture,Table,Customer 030,5,206.49,0.1,929.21,219.63
+ORD-00986,2020-09-03,North,Consumer,Office Supplies,Storage Box,Customer 013,3,28.75,0.0,86.25,35.89
+ORD-00987,2020-09-13,West,Corporate,Furniture,Table,Customer 060,7,243.29,0.2,1362.42,378.83
+ORD-00988,2020-09-07,South,Home Office,Technology,Printer,Customer 057,1,259.0,0.0,259.0,78.88
+ORD-00989,2020-10-16,North,Corporate,Furniture,Bookcase,Customer 033,8,146.8,0.05,1115.68,227.11
+ORD-00990,2020-11-29,South,Corporate,Office Supplies,Binder,Customer 016,8,9.99,0.05,75.92,16.95
+ORD-00991,2020-12-12,North,Home Office,Office Supplies,Binder,Customer 017,8,13.92,0.02,109.13,37.18
+ORD-00992,2020-11-04,East,Home Office,Technology,Laptop,Customer 008,2,683.79,0.1,1230.82,351.65
+ORD-00993,2020-10-27,Central,Consumer,Office Supplies,Binder,Customer 057,7,10.56,0.1,66.53,21.9
+ORD-00994,2020-06-03,East,Home Office,Office Supplies,Storage Box,Customer 038,5,27.11,0.2,108.44,14.01
+ORD-00995,2020-02-25,West,Corporate,Technology,Keyboard,Customer 048,4,40.42,0.1,145.51,28.42
+ORD-00996,2020-01-04,Central,Corporate,Technology,Laptop,Customer 005,7,655.84,0.2,3672.7,1114.66
+ORD-00997,2020-08-08,North,Corporate,Technology,Monitor,Customer 013,8,159.39,0.0,1275.12,363.16
+ORD-00998,2020-04-18,North,Consumer,Office Supplies,Binder,Customer 052,4,10.96,0.1,39.46,10.76
+ORD-00999,2020-11-15,North,Home Office,Technology,Laptop,Customer 019,2,621.39,0.05,1180.64,464.25
+ORD-01000,2020-01-16,East,Corporate,Furniture,Chair,Customer 001,1,109.89,0.0,109.89,24.22
+ORD-01001,2020-01-22,North,Home Office,Technology,Printer,Customer 039,5,254.22,0.1,1143.99,203.55
+ORD-01002,2020-11-05,East,Corporate,Office Supplies,Pen,Customer 021,4,4.64,0.2,14.85,4.02
+ORD-01003,2020-11-08,North,Corporate,Furniture,Chair,Customer 001,8,136.01,0.1,979.27,183.55
+ORD-01004,2020-03-12,North,Consumer,Office Supplies,Pen,Customer 045,4,3.81,0.15,12.95,2.48
+ORD-01005,2020-08-31,East,Home Office,Technology,Laptop,Customer 041,6,536.89,0.05,3060.27,460.48
+ORD-01006,2020-06-15,West,Consumer,Office Supplies,Storage Box,Customer 026,2,23.64,0.1,42.55,4.64
+ORD-01007,2020-12-24,Central,Home Office,Furniture,Bookcase,Customer 039,4,150.68,0.15,512.31,68.97
+ORD-01008,2020-09-15,North,Corporate,Technology,Keyboard,Customer 054,8,30.82,0.1,221.9,26.29
+ORD-01009,2020-09-03,West,Consumer,Technology,Monitor,Customer 011,2,154.43,0.2,247.09,94.2
+ORD-01010,2020-06-16,Central,Corporate,Technology,Keyboard,Customer 043,8,40.69,0.2,260.42,91.95
+ORD-01011,2020-03-10,Central,Home Office,Office Supplies,Storage Box,Customer 006,6,28.35,0.15,144.59,24.23
+ORD-01012,2020-11-03,North,Corporate,Furniture,Table,Customer 042,7,233.32,0.02,1600.58,543.03
+ORD-01013,2020-05-28,North,Consumer,Furniture,Cabinet,Customer 060,4,190.41,0.0,761.64,189.0
+ORD-01014,2020-03-06,Central,Corporate,Office Supplies,Paper,Customer 020,1,18.58,0.02,18.21,2.97
+ORD-01015,2020-08-04,South,Corporate,Office Supplies,Binder,Customer 034,4,10.3,0.0,41.2,10.65
+ORD-01016,2020-08-23,South,Corporate,Technology,Printer,Customer 044,8,192.08,0.05,1459.81,538.29
+ORD-01017,2020-12-06,Central,Home Office,Technology,Phone,Customer 021,5,480.41,0.2,1921.64,678.26
+ORD-01018,2020-12-27,East,Home Office,Technology,Printer,Customer 019,7,185.06,0.05,1230.65,451.27
+ORD-01019,2020-04-17,Central,Consumer,Office Supplies,Paper,Customer 060,3,20.31,0.2,48.74,13.28
+ORD-01020,2020-12-03,Central,Consumer,Technology,Phone,Customer 026,6,466.6,0.1,2519.64,271.88
+ORD-01021,2020-07-19,South,Home Office,Office Supplies,Pen,Customer 019,4,4.29,0.15,14.59,4.08
+ORD-01022,2020-03-08,South,Home Office,Technology,Keyboard,Customer 030,3,35.97,0.1,97.12,19.06
+ORD-01023,2020-05-29,Central,Consumer,Technology,Monitor,Customer 048,1,171.07,0.15,145.41,53.35
+ORD-01024,2020-03-16,South,Corporate,Office Supplies,Binder,Customer 060,1,10.25,0.1,9.22,3.24
+ORD-01025,2020-01-27,North,Home Office,Office Supplies,Pen,Customer 038,7,4.68,0.2,26.21,4.54
+ORD-01026,2020-05-05,North,Consumer,Furniture,Table,Customer 020,3,221.55,0.1,598.19,103.04
+ORD-01027,2020-12-09,West,Corporate,Office Supplies,Storage Box,Customer 018,8,23.81,0.0,190.48,73.34
+ORD-01028,2020-03-03,East,Home Office,Office Supplies,Binder,Customer 002,8,11.02,0.2,70.53,25.51
+ORD-01029,2020-10-30,North,Corporate,Office Supplies,Storage Box,Customer 020,3,21.39,0.0,64.17,13.21
+ORD-01030,2020-10-02,North,Home Office,Technology,Printer,Customer 036,8,185.46,0.15,1261.13,297.38
+ORD-01031,2020-11-29,North,Consumer,Office Supplies,Paper,Customer 012,3,14.79,0.1,39.93,6.58
+ORD-01032,2020-03-03,North,Home Office,Technology,Monitor,Customer 006,5,202.77,0.0,1013.85,400.08
+ORD-01033,2020-03-04,East,Corporate,Office Supplies,Binder,Customer 028,1,10.91,0.0,10.91,1.49
+ORD-01034,2020-09-22,Central,Corporate,Office Supplies,Stapler,Customer 029,3,9.25,0.2,22.2,6.57
+ORD-01035,2020-06-29,West,Home Office,Technology,Laptop,Customer 043,1,588.48,0.02,576.71,215.98
+ORD-01036,2020-04-20,Central,Home Office,Office Supplies,Binder,Customer 038,6,11.04,0.2,52.99,10.77
+ORD-01037,2020-02-08,East,Corporate,Furniture,Desk,Customer 026,8,220.99,0.05,1679.52,351.93
+ORD-01038,2020-12-21,North,Consumer,Technology,Keyboard,Customer 041,4,37.7,0.15,128.18,25.68
+ORD-01039,2020-09-18,West,Corporate,Technology,Keyboard,Customer 051,7,33.47,0.15,199.15,64.38
+ORD-01040,2020-05-18,North,Consumer,Office Supplies,Stapler,Customer 027,2,8.45,0.0,16.9,5.26
+ORD-01041,2020-06-19,West,Consumer,Technology,Keyboard,Customer 001,2,33.45,0.02,65.56,19.89
+ORD-01042,2020-02-23,West,Consumer,Technology,Phone,Customer 047,5,495.35,0.1,2229.08,838.89
+ORD-01043,2020-06-27,West,Corporate,Office Supplies,Pen,Customer 039,2,4.57,0.02,8.96,2.88
+ORD-01044,2020-07-18,North,Home Office,Office Supplies,Stapler,Customer 036,7,8.93,0.02,61.26,20.78
+ORD-01045,2020-12-17,East,Consumer,Office Supplies,Binder,Customer 010,7,12.29,0.05,81.73,32.42
+ORD-01046,2020-11-23,Central,Home Office,Technology,Phone,Customer 027,8,425.24,0.05,3231.82,558.97
+ORD-01047,2020-09-14,South,Corporate,Office Supplies,Binder,Customer 020,2,13.93,0.1,25.07,4.36
+ORD-01048,2020-02-16,West,Consumer,Office Supplies,Binder,Customer 006,3,12.33,0.0,36.99,7.29
+ORD-01049,2020-10-10,Central,Consumer,Furniture,Cabinet,Customer 060,3,173.72,0.15,442.99,85.04
+ORD-01050,2020-12-12,Central,Home Office,Technology,Printer,Customer 001,4,252.54,0.2,808.13,313.4
+ORD-01051,2020-08-05,West,Home Office,Furniture,Desk,Customer 048,1,270.05,0.02,264.65,56.81
+ORD-01052,2020-09-25,Central,Consumer,Technology,Keyboard,Customer 054,3,35.17,0.0,105.51,30.93
+ORD-01053,2020-07-13,North,Consumer,Furniture,Desk,Customer 054,2,240.35,0.1,432.63,137.12
+ORD-01054,2020-04-19,North,Home Office,Office Supplies,Storage Box,Customer 014,5,28.86,0.2,115.44,27.17
+ORD-01055,2020-01-19,Central,Home Office,Furniture,Chair,Customer 023,1,124.99,0.05,118.74,38.35
+ORD-01056,2020-02-24,North,Home Office,Technology,Printer,Customer 023,1,188.43,0.1,169.59,58.63
+ORD-01057,2020-09-27,East,Consumer,Furniture,Chair,Customer 059,8,98.7,0.2,631.68,198.95
+ORD-01058,2020-08-28,South,Corporate,Furniture,Table,Customer 058,3,212.75,0.05,606.34,230.34
+ORD-01059,2020-08-12,West,Corporate,Technology,Monitor,Customer 023,7,147.98,0.2,828.69,273.85
+ORD-01060,2020-04-07,South,Consumer,Furniture,Table,Customer 048,6,240.32,0.02,1413.08,306.83
+ORD-01061,2020-09-02,Central,Corporate,Technology,Printer,Customer 032,8,243.75,0.2,1560.0,548.76
+ORD-01062,2020-07-23,East,Home Office,Furniture,Desk,Customer 008,2,287.4,0.02,563.3,208.61
+ORD-01063,2020-09-13,North,Home Office,Technology,Laptop,Customer 044,6,633.54,0.15,3231.05,569.54
+ORD-01064,2020-08-10,East,Corporate,Furniture,Chair,Customer 049,7,109.1,0.02,748.43,148.36
+ORD-01065,2020-04-05,South,Consumer,Furniture,Desk,Customer 043,7,231.77,0.2,1297.91,201.42
+ORD-01066,2020-02-22,West,Home Office,Office Supplies,Binder,Customer 013,3,10.83,0.02,31.84,9.44
+ORD-01067,2020-05-20,Central,Consumer,Furniture,Chair,Customer 040,4,102.33,0.0,409.32,125.21
+ORD-01068,2020-09-25,South,Home Office,Technology,Monitor,Customer 022,7,178.65,0.15,1062.97,286.34
+ORD-01069,2020-01-27,South,Corporate,Furniture,Bookcase,Customer 023,7,127.25,0.0,890.75,325.55
+ORD-01070,2020-01-01,North,Home Office,Furniture,Desk,Customer 019,8,239.42,0.15,1628.06,597.94
+ORD-01071,2020-04-04,South,Corporate,Furniture,Bookcase,Customer 020,2,119.68,0.0,239.36,51.49
+ORD-01072,2020-03-07,South,Home Office,Furniture,Cabinet,Customer 034,6,158.51,0.05,903.51,315.77
+ORD-01073,2020-07-15,North,Consumer,Technology,Phone,Customer 008,1,494.96,0.2,395.97,57.33
+ORD-01074,2020-04-08,West,Consumer,Technology,Phone,Customer 040,6,445.7,0.1,2406.78,260.19
+ORD-01075,2020-04-13,East,Consumer,Technology,Monitor,Customer 013,7,183.27,0.05,1218.75,176.75
+ORD-01076,2020-10-13,Central,Corporate,Furniture,Chair,Customer 059,7,101.33,0.1,638.38,158.24
+ORD-01077,2020-09-14,West,Consumer,Office Supplies,Pen,Customer 045,3,3.7,0.15,9.44,3.58
+ORD-01078,2020-12-21,North,Corporate,Furniture,Cabinet,Customer 056,2,153.93,0.15,261.68,73.86
+ORD-01079,2020-07-18,South,Corporate,Technology,Monitor,Customer 001,3,184.66,0.15,470.88,88.75
+ORD-01080,2020-09-19,East,Home Office,Office Supplies,Stapler,Customer 017,5,10.14,0.05,48.16,9.63
+ORD-01081,2020-10-09,North,Consumer,Technology,Phone,Customer 016,5,400.35,0.02,1961.71,263.63
+ORD-01082,2020-05-22,Central,Corporate,Technology,Monitor,Customer 053,4,182.24,0.0,728.96,164.31
+ORD-01083,2020-11-19,West,Corporate,Furniture,Chair,Customer 046,5,129.59,0.1,583.16,79.02
+ORD-01084,2020-05-30,South,Consumer,Office Supplies,Paper,Customer 053,6,16.18,0.05,92.23,33.15
+ORD-01085,2020-01-09,East,Home Office,Technology,Printer,Customer 042,5,249.31,0.2,997.24,208.12
+ORD-01086,2020-04-15,West,Consumer,Furniture,Bookcase,Customer 014,7,122.64,0.02,841.31,166.63
+ORD-01087,2020-08-10,South,Corporate,Technology,Printer,Customer 012,8,195.05,0.02,1529.19,551.03
+ORD-01088,2020-09-08,Central,Consumer,Office Supplies,Pen,Customer 002,5,3.51,0.02,17.2,2.95
+ORD-01089,2020-12-17,West,Consumer,Technology,Laptop,Customer 028,4,639.48,0.2,2046.34,202.35
+ORD-01090,2020-02-21,West,Consumer,Office Supplies,Paper,Customer 039,2,17.21,0.0,34.42,13.32
+ORD-01091,2020-01-07,West,Home Office,Technology,Monitor,Customer 016,2,164.94,0.2,263.9,55.45
+ORD-01092,2020-01-05,Central,Consumer,Office Supplies,Pen,Customer 055,2,3.57,0.1,6.43,1.14
+ORD-01093,2020-08-15,West,Corporate,Furniture,Table,Customer 010,4,176.42,0.2,564.54,174.87
+ORD-01094,2020-10-05,North,Consumer,Technology,Phone,Customer 019,2,481.99,0.1,867.58,314.45
+ORD-01095,2020-04-24,North,Corporate,Furniture,Desk,Customer 023,5,234.34,0.2,937.36,257.38
+ORD-01096,2020-02-27,East,Consumer,Technology,Laptop,Customer 019,6,550.85,0.05,3139.85,1183.71
+ORD-01097,2020-02-13,Central,Home Office,Technology,Monitor,Customer 028,6,186.45,0.2,894.96,234.86
+ORD-01098,2020-12-07,West,Home Office,Furniture,Bookcase,Customer 057,2,128.46,0.1,231.23,47.74
+ORD-01099,2020-05-15,West,Home Office,Technology,Laptop,Customer 056,3,715.0,0.02,2102.1,674.61
+ORD-01100,2020-07-18,East,Corporate,Technology,Laptop,Customer 037,7,757.54,0.05,5037.64,1859.39
+ORD-01101,2020-06-14,Central,Consumer,Furniture,Bookcase,Customer 021,8,136.16,0.2,871.42,85.53
+ORD-01102,2020-11-04,West,Corporate,Technology,Monitor,Customer 025,7,183.2,0.15,1090.04,258.74
+ORD-01103,2020-09-29,East,Consumer,Furniture,Chair,Customer 038,7,121.16,0.2,678.5,99.48
+ORD-01104,2020-04-22,West,Consumer,Furniture,Chair,Customer 014,1,114.06,0.1,102.65,12.08
+ORD-01105,2020-02-26,North,Corporate,Furniture,Desk,Customer 019,8,226.69,0.15,1541.49,163.33
+ORD-01106,2020-08-03,South,Consumer,Technology,Monitor,Customer 008,3,172.06,0.0,516.18,109.0
+ORD-01107,2020-08-05,South,Home Office,Technology,Phone,Customer 005,8,538.31,0.02,4220.35,1721.67
+ORD-01108,2020-07-06,North,Consumer,Technology,Laptop,Customer 037,7,568.03,0.02,3896.69,1075.76
+ORD-01109,2020-03-12,West,Home Office,Furniture,Table,Customer 027,6,205.76,0.2,987.65,179.19
+ORD-01110,2020-05-26,North,Consumer,Office Supplies,Paper,Customer 039,3,18.02,0.0,54.06,16.28
+ORD-01111,2020-08-04,West,Corporate,Office Supplies,Pen,Customer 059,5,4.3,0.1,19.35,2.43
+ORD-01112,2020-05-19,Central,Home Office,Furniture,Desk,Customer 048,4,250.68,0.0,1002.72,355.29
+ORD-01113,2020-04-04,Central,Home Office,Office Supplies,Paper,Customer 053,8,17.85,0.2,114.24,22.55
+ORD-01114,2020-07-13,North,Corporate,Office Supplies,Storage Box,Customer 013,5,21.48,0.0,107.4,33.42
+ORD-01115,2020-06-20,North,Corporate,Technology,Phone,Customer 007,2,430.22,0.0,860.44,166.1
+ORD-01116,2020-06-07,North,Consumer,Office Supplies,Paper,Customer 016,5,15.31,0.15,65.07,14.84
+ORD-01117,2020-10-15,Central,Corporate,Technology,Laptop,Customer 021,2,753.78,0.0,1507.56,189.71
+ORD-01118,2020-05-24,Central,Home Office,Technology,Keyboard,Customer 049,7,37.84,0.02,259.58,53.53
+ORD-01119,2020-02-19,South,Home Office,Office Supplies,Paper,Customer 033,3,14.91,0.1,40.26,10.54
+ORD-01120,2020-01-20,South,Consumer,Office Supplies,Storage Box,Customer 006,2,29.08,0.02,57.0,8.65
+ORD-01121,2020-12-14,West,Home Office,Technology,Phone,Customer 034,6,470.92,0.02,2769.01,873.05
+ORD-01122,2020-07-03,West,Corporate,Technology,Printer,Customer 016,4,259.36,0.15,881.82,330.68
+ORD-01123,2020-03-19,East,Corporate,Technology,Laptop,Customer 010,5,661.03,0.0,3305.15,893.47
+ORD-01124,2020-08-20,South,Corporate,Technology,Laptop,Customer 018,6,615.69,0.0,3694.14,1352.96
+ORD-01125,2020-08-23,South,Corporate,Furniture,Table,Customer 042,3,243.25,0.15,620.29,155.71
+ORD-01126,2020-07-05,Central,Corporate,Furniture,Cabinet,Customer 059,3,171.27,0.15,436.74,62.91
+ORD-01127,2020-06-09,South,Home Office,Furniture,Cabinet,Customer 029,5,198.78,0.2,795.12,299.92
+ORD-01128,2020-11-25,North,Consumer,Office Supplies,Stapler,Customer 001,3,10.14,0.05,28.9,8.66
+ORD-01129,2020-10-18,South,Consumer,Technology,Printer,Customer 056,8,233.4,0.05,1773.84,483.79
+ORD-01130,2020-11-24,East,Corporate,Technology,Laptop,Customer 012,2,747.69,0.1,1345.84,234.9
+ORD-01131,2020-04-12,South,Consumer,Furniture,Bookcase,Customer 039,8,125.52,0.2,803.33,198.53
+ORD-01132,2020-05-22,East,Home Office,Technology,Printer,Customer 010,4,205.76,0.0,823.04,101.77
+ORD-01133,2020-07-13,North,Corporate,Furniture,Table,Customer 014,1,188.19,0.0,188.19,25.26
+ORD-01134,2020-12-16,East,Corporate,Office Supplies,Binder,Customer 006,3,10.14,0.1,27.38,10.42
+ORD-01135,2020-12-30,East,Corporate,Office Supplies,Binder,Customer 043,5,10.64,0.0,53.2,20.87
+ORD-01136,2020-08-07,South,Corporate,Technology,Monitor,Customer 023,7,178.81,0.15,1063.92,203.05
+ORD-01137,2020-03-23,Central,Corporate,Furniture,Cabinet,Customer 025,1,178.84,0.15,152.01,51.37
+ORD-01138,2020-12-07,East,Consumer,Furniture,Bookcase,Customer 001,3,159.98,0.02,470.34,125.66
+ORD-01139,2020-06-11,North,Home Office,Furniture,Bookcase,Customer 034,1,164.61,0.02,161.32,36.57
+ORD-01140,2020-11-23,Central,Consumer,Technology,Monitor,Customer 048,4,174.83,0.15,594.42,98.19
+ORD-01141,2020-11-03,South,Corporate,Technology,Monitor,Customer 044,1,171.59,0.05,163.01,66.45
+ORD-01142,2020-06-06,East,Consumer,Office Supplies,Storage Box,Customer 042,8,24.23,0.05,184.15,56.5
+ORD-01143,2020-10-04,East,Corporate,Technology,Monitor,Customer 030,7,171.78,0.15,1022.09,223.87
+ORD-01144,2020-10-04,East,Corporate,Office Supplies,Storage Box,Customer 041,5,26.82,0.0,134.1,16.28
+ORD-01145,2020-02-23,North,Consumer,Office Supplies,Storage Box,Customer 007,8,27.25,0.15,185.3,22.11
+ORD-01146,2020-02-21,West,Home Office,Office Supplies,Paper,Customer 043,5,20.28,0.02,99.37,34.79
+ORD-01147,2020-08-20,East,Consumer,Technology,Printer,Customer 008,6,257.04,0.1,1388.02,390.2
+ORD-01148,2020-11-26,West,Home Office,Furniture,Chair,Customer 024,4,120.33,0.05,457.25,67.96
+ORD-01149,2020-05-15,South,Corporate,Office Supplies,Binder,Customer 001,7,9.98,0.0,69.86,26.13
+ORD-01150,2020-07-10,Central,Home Office,Office Supplies,Stapler,Customer 021,6,7.93,0.15,40.44,4.03
+ORD-01151,2020-05-03,East,Corporate,Technology,Phone,Customer 042,7,536.77,0.15,3193.78,858.39
+ORD-01152,2020-11-21,South,Home Office,Technology,Printer,Customer 058,6,221.37,0.1,1195.4,401.31
+ORD-01153,2020-12-29,West,Home Office,Technology,Phone,Customer 051,7,539.28,0.2,3019.97,347.3
+ORD-01154,2020-10-10,North,Corporate,Technology,Laptop,Customer 006,1,635.36,0.2,508.29,80.81
+ORD-01155,2020-03-19,North,Home Office,Office Supplies,Paper,Customer 037,7,14.92,0.2,83.55,29.31
+ORD-01156,2020-08-20,West,Corporate,Technology,Monitor,Customer 042,4,166.84,0.15,567.26,82.46
+ORD-01157,2020-07-12,West,Home Office,Technology,Keyboard,Customer 006,3,36.61,0.2,87.86,8.31
+ORD-01158,2020-02-22,North,Home Office,Technology,Laptop,Customer 010,5,594.31,0.02,2912.12,1133.3
+ORD-01159,2020-09-10,Central,Consumer,Furniture,Chair,Customer 032,1,116.27,0.1,104.64,12.27
+ORD-01160,2020-02-09,North,Corporate,Furniture,Bookcase,Customer 041,8,155.55,0.02,1219.51,399.24
+ORD-01161,2020-04-01,West,Home Office,Office Supplies,Paper,Customer 008,6,21.2,0.1,114.48,12.2
+ORD-01162,2020-11-03,East,Consumer,Office Supplies,Pen,Customer 060,2,3.56,0.0,7.12,1.85
+ORD-01163,2020-09-22,East,Consumer,Technology,Keyboard,Customer 008,4,29.07,0.02,113.95,40.0
+ORD-01164,2020-12-20,Central,Corporate,Furniture,Table,Customer 013,2,198.55,0.15,337.54,68.16
+ORD-01165,2020-08-27,West,Corporate,Furniture,Cabinet,Customer 026,4,159.26,0.02,624.3,131.65
+ORD-01166,2020-05-23,Central,Consumer,Office Supplies,Stapler,Customer 020,3,9.95,0.2,23.88,5.82
+ORD-01167,2020-08-16,East,Home Office,Furniture,Bookcase,Customer 040,2,145.41,0.1,261.74,90.32
+ORD-01168,2020-06-29,South,Home Office,Technology,Printer,Customer 011,1,256.28,0.05,243.47,57.57
+ORD-01169,2020-05-30,West,Home Office,Office Supplies,Pen,Customer 026,1,3.45,0.05,3.28,0.93
+ORD-01170,2020-04-05,South,Consumer,Technology,Keyboard,Customer 024,3,38.52,0.0,115.56,48.2
+ORD-01171,2020-12-18,North,Corporate,Technology,Printer,Customer 037,6,251.58,0.15,1283.06,484.52
+ORD-01172,2020-05-25,West,Home Office,Technology,Laptop,Customer 036,5,700.61,0.2,2802.44,1030.04
+ORD-01173,2020-11-26,East,Corporate,Furniture,Bookcase,Customer 013,4,117.3,0.1,422.28,107.85
+ORD-01174,2020-05-20,East,Consumer,Furniture,Desk,Customer 039,6,268.53,0.02,1578.96,385.39
+ORD-01175,2020-05-25,North,Home Office,Technology,Printer,Customer 019,3,247.06,0.1,667.06,262.75
+ORD-01176,2020-09-30,Central,Consumer,Furniture,Chair,Customer 005,8,102.51,0.1,738.07,138.77
+ORD-01177,2020-05-20,South,Corporate,Furniture,Chair,Customer 036,6,119.73,0.0,718.38,216.95
+ORD-01178,2020-12-22,Central,Corporate,Office Supplies,Paper,Customer 054,6,20.84,0.0,125.04,51.42
+ORD-01179,2020-01-25,Central,Consumer,Technology,Keyboard,Customer 056,7,31.55,0.0,220.85,80.09
+ORD-01180,2020-07-07,West,Home Office,Technology,Laptop,Customer 017,1,558.93,0.05,530.98,207.08
+ORD-01181,2020-06-17,West,Corporate,Furniture,Desk,Customer 060,3,267.81,0.0,803.43,307.0
+ORD-01182,2020-03-16,West,Corporate,Office Supplies,Storage Box,Customer 043,2,25.2,0.02,49.39,12.03
+ORD-01183,2020-12-04,East,Corporate,Furniture,Table,Customer 015,2,192.14,0.05,365.07,72.68
+ORD-01184,2020-06-29,East,Consumer,Office Supplies,Binder,Customer 045,2,10.16,0.1,18.29,7.08
+ORD-01185,2020-01-07,West,Corporate,Furniture,Desk,Customer 032,2,245.07,0.15,416.62,70.42
+ORD-01186,2020-09-20,Central,Corporate,Office Supplies,Storage Box,Customer 042,3,28.13,0.0,84.39,12.3
+ORD-01187,2020-04-22,Central,Corporate,Furniture,Cabinet,Customer 033,4,192.64,0.02,755.15,299.35
+ORD-01188,2020-08-04,North,Corporate,Office Supplies,Paper,Customer 010,8,20.44,0.2,130.82,46.69
+ORD-01189,2020-01-09,Central,Consumer,Furniture,Chair,Customer 031,8,113.6,0.0,908.8,128.98
+ORD-01190,2020-02-13,South,Consumer,Technology,Printer,Customer 033,7,220.63,0.0,1544.41,444.17
+ORD-01191,2020-07-08,North,Home Office,Furniture,Table,Customer 013,5,186.52,0.02,913.95,218.24
+ORD-01192,2020-09-28,West,Home Office,Furniture,Chair,Customer 044,1,126.32,0.0,126.32,44.73
+ORD-01193,2020-01-28,Central,Home Office,Furniture,Desk,Customer 005,2,238.98,0.15,406.27,76.24
+ORD-01194,2020-07-26,South,Consumer,Technology,Keyboard,Customer 032,4,30.85,0.02,120.93,37.82
+ORD-01195,2020-05-27,West,Corporate,Office Supplies,Paper,Customer 007,3,18.02,0.2,43.25,8.8
+ORD-01196,2020-06-05,Central,Home Office,Technology,Monitor,Customer 021,2,158.4,0.05,300.96,42.9
+ORD-01197,2020-03-13,Central,Home Office,Furniture,Table,Customer 022,1,185.62,0.05,176.34,26.12
+ORD-01198,2020-03-28,West,Consumer,Office Supplies,Pen,Customer 031,1,3.98,0.02,3.9,1.07
+ORD-01199,2020-01-24,West,Home Office,Office Supplies,Pen,Customer 054,4,4.04,0.02,15.84,3.02
+ORD-01200,2020-02-18,North,Home Office,Furniture,Table,Customer 032,6,247.03,0.05,1408.07,300.59
